@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KiRun · Subscription confirmed</title>
+<meta name="description" content="Your subscription to the KiRun newsletter is confirmed.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/assets/brand/pittogramma.png">
+<link rel="canonical" href="https://go.ki-run.it/en/newsletter-confirmed/">
+<style>
+@font-face { font-family: "Poppins"; font-weight: 400; font-display: swap; src: url("/assets/poppins-400.woff2") format("woff2"); }
+@font-face { font-family: "Poppins"; font-weight: 500; font-display: swap; src: url("/assets/poppins-500.woff2") format("woff2"); }
+:root {
+  --arancio: #F76716; --arancio-2: #F8840F; --blu: #203A5D; --blu-notte: #16293F;
+  --azzurro: #91ABBD; --carta: #F7F9FB; --bianco: #FFFFFF;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100vh; font-family: "Poppins", system-ui, sans-serif; font-weight: 400;
+  color: var(--bianco); background: var(--blu-notte);
+  background-image: radial-gradient(60rem 40rem at 50% -10rem, #203A5D 0%, rgba(32,58,93,0) 70%);
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto 0; height: 6px; background: var(--arancio); z-index: 2; }
+main { max-width: 34rem; margin: 0 auto; padding: 2.5rem 16px 3rem; }
+header { text-align: center; margin-bottom: 1.75rem; }
+header img { width: 190px; height: auto; display: block; margin: 0 auto 1rem; }
+header p { margin: 0; color: var(--azzurro); font-size: .95rem; line-height: 1.5; }
+h2 {
+  font-weight: 500; font-size: .78rem; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--arancio-2); margin: 2rem 0 .75rem;
+}
+ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .65rem; }
+a.link {
+  display: flex; align-items: center; gap: .9rem; min-height: 4rem; padding: .7rem 1rem .7rem .7rem;
+  border-radius: 14px; text-decoration: none; color: var(--bianco);
+  background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12);
+  transition: background .15s, transform .15s;
+}
+a.link:hover, a.link:focus-visible { background: rgba(255,255,255,.13); transform: translateY(-1px); outline: none; }
+a.link:focus-visible { box-shadow: 0 0 0 3px var(--arancio); }
+a.link img, a.link .ico {
+  flex: 0 0 3.25rem; width: 3.25rem; height: 3.25rem; border-radius: 10px; object-fit: cover;
+}
+a.link .ico { display: grid; place-items: center; background: var(--blu); }
+a.link .ico svg { width: 1.5rem; height: 1.5rem; stroke: var(--arancio-2); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+a.link .ico img { width: 2rem; height: auto; border-radius: 0; flex: none; }
+.t { display: flex; flex-direction: column; gap: .1rem; min-width: 0; }
+.t strong { font-weight: 500; font-size: 1rem; line-height: 1.3; }
+.t span { font-size: .82rem; color: var(--azzurro); line-height: 1.35; }
+a.link::after { content: "›"; margin-left: auto; padding-left: .5rem; font-size: 1.5rem; color: var(--azzurro); }
+a.evidenza { background: var(--arancio); border-color: var(--arancio); }
+a.evidenza:hover, a.evidenza:focus-visible { background: var(--arancio-2); }
+a.evidenza .ico { background: rgba(22,41,63,.25); }
+a.evidenza .ico svg { stroke: var(--bianco); }
+a.evidenza .t span, a.evidenza::after { color: #FFE9DA; }
+footer { margin-top: 2.5rem; text-align: center; font-size: .78rem; color: var(--azzurro); line-height: 1.6; }
+footer a { color: var(--azzurro); }
+
+.ok { text-align: center; margin: 0 0 1.75rem; }
+.ok .spunta { width: 4rem; height: 4rem; border-radius: 50%; background: var(--arancio); display: grid; place-items: center; margin: 0 auto 1rem; }
+.ok .spunta svg { width: 2rem; height: 2rem; stroke: var(--bianco); fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.ok h1 { font-weight: 500; font-size: 1.6rem; line-height: 1.25; margin: 0 0 .6rem; }
+.ok p { margin: 0; color: #DFE8EF; font-size: 1rem; line-height: 1.55; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="/assets/brand/logo-orizzontale-bianco.png" alt="KiRun" width="190" height="60">
+  </header>
+  <div class="ok">
+    <div class="spunta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h1>Subscription confirmed</h1>
+    <p>Thank you: from today you receive the KiRun newsletter, with early access to new races and offers for the community. A welcome email is on its way.</p>
+  </div>
+  <ul>
+    <li>
+      <a class="link evidenza" href="https://ki-run.it/en/race-calendar/?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=conferma">
+        <span class="ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span>
+        <span class="t"><strong>Race calendar</strong><span>Marathons and half marathons with guaranteed bib</span></span>
+      </a>
+    </li>
+    <li>
+      <a class="link" href="https://ki-run.it/en/?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=conferma">
+        <span class="ico"><img src="/assets/brand/pittogramma.png" alt=""></span>
+        <span class="t"><strong>ki-run.it</strong><span>The KiRun website</span></span>
+      </a>
+    </li>
+  </ul>
+  <footer>
+    KiRun · running trips · <a href="/cookie/">Cookie</a>
+  </footer>
+</main>
+</body>
+</html>
