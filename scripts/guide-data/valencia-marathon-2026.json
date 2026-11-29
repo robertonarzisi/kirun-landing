@@ -1,8 +1,8 @@
 {
  "slug": "valencia-marathon-2026",
  "updated_at": {
-  "it": "23 novembre 2026",
-  "en": "27 November 2026"
+  "it": "29 novembre 2026",
+  "en": "29 November 2026"
  },
  "it": {
   "meta_description": "La guida KiRun per la Valencia Marathon 2026: {{hotel:nome_breve}}, assistenza dello staff, sabato KiRun, Expo 42K, griglie di partenza, percorso e mini guida della città.",
@@ -21,11 +21,11 @@
    "in_breve": [
     {
      "k": "Gara",
-     "v": "<b>Domenica 6 dicembre 2026</b>, partenze a ondate dalle 8:15 (cajones 1–3) alle 9:35 (cajón 11)"
+     "v": "<b>Domenica 6 dicembre 2026</b>, partenze a ondate dalle 8:15 (cajones 1–3) alle 9:35 (cajón 11); cajones aperti dalle 7:15"
     },
     {
      "k": "Partenza e arrivo",
-     "v": "Città delle Arti e delle Scienze: partenza dal Pont de Montolivet, arrivo sulla passerella blu sul lago, davanti all'Hemisfèric"
+     "v": "Città delle Arti e delle Scienze: partenza dalla Plaça de la Marató, verso il Pont de Montolivet; arrivo sulla passerella blu sul lago, davanti all'Hemisfèric"
     },
     {
      "k": "Expo",
@@ -62,6 +62,10 @@
      "url": "https://www.valenciaciudaddelrunning.com/en/marathon/maraton/"
     },
     {
+     "label": "Race Guide ufficiale 2026",
+     "url": "https://www.valenciaciudaddelrunning.com/en/marathon/race-guide/"
+    },
+    {
      "label": "Regolamento 2026",
      "url": "https://www.valenciaciudaddelrunning.com/en/marathon/regulations-valencia-marathon/"
     },
@@ -76,6 +80,14 @@
     {
      "label": "Tabella dei passaggi 2026 (PDF)",
      "url": "https://www.valenciaciudaddelrunning.com/wp-content/uploads/2026/11/tiempos-de-paso-42k-valencia-2026.pdf"
+    },
+    {
+     "label": "Pianta degli accessi ai cajones (PDF)",
+     "url": "https://www.valenciaciudaddelrunning.com/wp-content/uploads/2026/11/plano-boxes-a3.pdf"
+    },
+    {
+     "label": "App ufficiale",
+     "url": "https://www.valenciaciudaddelrunning.com/en/marathon/download-app/"
     },
     {
      "label": "Servizi al corridore",
@@ -108,11 +120,11 @@
      },
      {
       "tipo": "p",
-      "html": "Il percorso è <b>quasi perfettamente piatto</b>, 16 metri appena tra il punto più basso e il più alto. Parte dal <b>Pont de Montolivet</b>, accanto alla Città delle Arti e delle Scienze, va subito verso il mare e la zona universitaria, gira nei quartieri a nord, torna verso la costa attraverso il <b>Cabanyal</b>, entra nel <b>centro storico</b> passando sotto le Torres de Serranos, fa un ampio giro a ovest fino al Bioparc e chiude sulla <b>passerella blu</b> che galleggia sul lago della Città delle Arti, davanti all'Hemisfèric."
+      "html": "Il percorso è <b>quasi perfettamente piatto</b>, 16 metri appena tra il punto più basso e il più alto. Parte dalla <b>Plaça de la Marató</b>, accanto alla Città delle Arti e delle Scienze, attraversa il Pont de Montolivet, va subito verso il mare e la zona universitaria, gira nei quartieri a nord, torna verso la costa attraverso il <b>Cabanyal</b>, entra nel <b>centro storico</b> passando sotto le Torres de Serranos, fa un ampio giro a ovest fino al Bioparc e chiude sulla <b>passerella blu</b> che galleggia sul lago della Città delle Arti, davanti all'Hemisfèric."
      },
      {
       "tipo": "p",
-      "html": "In questa guida trovi le informazioni pratiche per il weekend: {{hotel:intro_viaggio}}hotel, assistenza KiRun, il sabato con noi, ritiro del pettorale, griglie di partenza, percorso, il dopo gara e una mini guida alla città. Orari e regole vengono dal sito ufficiale (regolamento 2026, pagina dell'Expo, mappa e tabella dei passaggi 2026), letto il 22 novembre. La <b>Race Guide ufficiale 2026</b> non è ancora uscita: quando arriva aggiorniamo la guida. Controlla sempre i <b>link ufficiali</b> nel riquadro a lato."
+      "html": "In questa guida trovi le informazioni pratiche per il weekend: {{hotel:intro_viaggio}}hotel, assistenza KiRun, il sabato con noi, ritiro del pettorale, griglie di partenza, percorso, il dopo gara e una mini guida alla città. Orari e regole vengono dalla <b>Race Guide ufficiale 2026</b> e dal sito dell'organizzatore (regolamento, pagina dell'Expo, mappa e tabella dei passaggi), letti il 29 novembre. Controlla sempre i <b>link ufficiali</b> nel riquadro a lato."
      },
      {
       "tipo": "box",
@@ -188,7 +200,7 @@
      },
      {
       "tipo": "p",
-      "html": "Un walking tour in versione maratoneta, concentrato nel centro della città, alla scoperta del cuore della <b>Ciudad del Running</b>. La visita è un <b>omaggio KiRun</b>, ma l'<b>iscrizione è obbligatoria, entro domenica 29 novembre</b>: <a href='https://tally.so/r/J1O2oK' target='_blank' rel='noopener'><b>iscriviti qui</b></a> (bastano nome e cognome, uno per ogni partecipante)."
+      "html": "Un walking tour in versione maratoneta, concentrato nel centro della città, alla scoperta del cuore della <b>Ciudad del Running</b>. La visita è un <b>omaggio KiRun</b>, ma l'<b>iscrizione è obbligatoria, entro domenica 29 novembre</b>: <a href='https://tally.so/r/J1O2oK' target='_blank' rel='noopener'><b>iscriviti qui</b></a> (bastano nome e cognome, uno per ogni partecipante). Dopo quella data scrivici: ti diciamo se c'è ancora posto."
      },
      {
       "tipo": "fatti",
@@ -213,7 +225,7 @@
      },
      {
       "tipo": "p",
-      "html": "Se non hai ancora il pettorale, ricorda che l'Expo <b>sabato chiude alle 19:00</b> (evita le fasce 12:00–14:00 e 17:00–19:00) e domenica non si ritira nulla. Poi pomeriggio leggero, <b>cena presto</b> e a base di carboidrati (prenota: il sabato della maratona i ristoranti sono pieni; e la paella a Valencia si mangia a pranzo, non a cena) e preparazione di pettorale e abbigliamento. {{hotel:sabato_sera}}"
+      "html": "Se non hai ancora il pettorale, ricorda che l'Expo <b>sabato chiude alle 19:00</b> (evita le fasce 12:00–14:00 e 17:00–18:00) e domenica non si ritira nulla. Poi pomeriggio leggero, <b>cena presto</b> e a base di carboidrati (prenota: il sabato della maratona i ristoranti sono pieni; e la paella a Valencia si mangia a pranzo, non a cena) e preparazione di pettorale e abbigliamento. {{hotel:sabato_sera}}"
      }
     ]
    },
@@ -250,11 +262,15 @@
        },
        {
         "k": "Orari",
-        "v": "Giovedì 3 dicembre <b>17:00–21:00</b> · venerdì 4 <b>9:00–21:00</b> · sabato 5 <b>9:00–19:00</b>. Fasce più affollate da evitare: 12:00–14:00 e 17:00–19:00."
+        "v": "Giovedì 3 dicembre <b>17:00–21:00</b> · venerdì 4 <b>9:00–21:00</b> · sabato 5 <b>9:00–19:00</b>. Fasce più affollate da evitare: venerdì 18:00–20:00; sabato 12:00–14:00 e 17:00–18:00."
        },
        {
         "k": "Con i mezzi",
         "v": "<b>Tram linea 4</b> fino all'ingresso principale della fiera; <b>bus EMT 62</b> (Benimàmet – Estació del Nord), ogni 10–15 minuti nei giorni feriali. Dall'aeroporto in taxi è una decina di minuti."
+       },
+       {
+        "k": "Deposito bagagli",
+        "v": "All'ingresso del padiglione, <b>3 €</b>: lasci la valigia, visiti l'Expo e la riprendi all'uscita."
        },
        {
         "k": "Dall'hotel",
@@ -269,12 +285,14 @@
      {
       "tipo": "ul",
       "voci": [
-       "Porta un <b>documento d'identità originale</b> e tieni a portata di mano la mail di conferma dell'iscrizione. Se l'organizzatore manda un <b>QR code</b> per il ritiro (per la mezza di ottobre è arrivato per email il giovedì prima della gara), controlla anche lo spam; se nei giorni prima della partenza non ti è arrivato nulla, scrivici.",
+       "Per il ritiro servono il <b>QR code</b> e un <b>documento d'identità originale e valido</b>. Il QR è nella mail con il tuo numero di pettorale, che l'organizzatore rimanda <b>mercoledì 2 dicembre</b> all'indirizzo usato per l'iscrizione: controlla anche lo spam. Se giovedì non l'hai ancora ricevuto, scrivici.",
+       "Con il pettorale ricevi il <b>braccialetto ufficiale</b>: domenica serve, insieme al pettorale, per <b>entrare nel cajón</b> e per <b>ritirare la medaglia</b>. Non lasciarlo in hotel.",
+       "Ricevi anche una <b>tessera Metrovalencia</b> ricaricabile con <b>quattro viaggi gratuiti</b> su metro e tram in zona AB+, aeroporto compreso, valida da venerdì 4 a lunedì 7 dicembre.",
        "Con il pettorale ricevi la <b>sacca del corridore</b> con i prodotti degli sponsor: frutta secca Importaco, latte Central Lechera Asturiana, ColaCao, barrette Nocilla, quinoa Brillante, patate Meléndez da microonde, chewing gum, caramelle e una bustina di vaselina Vithas.",
-       "Il <b>chip</b> è sul retro del pettorale: il regolamento chiede di verificarlo allo stand di controllo chip dell'Expo. Sempre sul retro vanno scritti <b>telefono di emergenza, eventuali patologie e gruppo sanguigno</b>.",
+       "Il <b>chip</b> è attaccato al pettorale ed è già attivo; se vuoi, puoi farlo verificare al punto di controllo vicino all'uscita dell'Expo. Sul retro del pettorale scrivi <b>telefono di emergenza, eventuali patologie e gruppo sanguigno</b>: come contatto scegli, se puoi, una persona che quel giorno è a Valencia.",
        "<b>Non puoi venire all'Expo?</b> Il ritiro per delega si fa autorizzando un'altra persona dall'<a href='https://tickets.valenciaciudaddelrunning.com/#/EN/servicios' target='_blank' rel='noopener'>Area del corridore</a>. Se ne hai bisogno, <b>contattaci</b>: ti diciamo noi chi delegare.",
-       "Cambio di griglia e cambio nome sono possibili dall'Area del corridore fino al <b>26 novembre</b>, con un costo di 25 €; dal 27 novembre non si cambia più nulla, nemmeno all'Expo.",
-       "Porta da casa <b>quattro spille</b> per il pettorale."
+       "Griglia e nominativo <b>non si possono più cambiare</b>, nemmeno all'Expo.",
+       "Le <b>spille</b> per il pettorale si chiedono al ritiro della maglietta, all'Expo."
       ]
      }
     ]
@@ -286,7 +304,7 @@
     "blocchi": [
      {
       "tipo": "p",
-      "html": "Partenza e arrivo sono entrambi alla <b>Città delle Arti e delle Scienze</b>: si parte dal <b>Pont de Montolivet</b> e si arriva sulla passerella blu sul lago, davanti all'<b>Hemisfèric</b>. I cajones si allineano alle spalle della partenza; il deposito borse, l'incisione delle medaglie e l'area dopo l'arrivo sono sull'<b>Avinguda del Professor López Piñero</b>, accanto all'Umbracle."
+      "html": "Partenza e arrivo sono entrambi alla <b>Città delle Arti e delle Scienze</b>: si parte dalla <b>Plaça de la Marató</b>, in direzione del Pont de Montolivet, e si arriva sulla passerella blu sul lago, davanti all'<b>Hemisfèric</b>. I cajones si allineano alle spalle della partenza, in fila per oltre un chilometro lungo l'Avinguda dels Germans Maristes; il deposito borse, l'incisione delle medaglie e l'area dopo l'arrivo sono sull'<b>Avinguda del Professor López Piñero</b>, accanto all'Umbracle."
      },
      {
       "tipo": "hotel_blocchi",
@@ -298,7 +316,7 @@
      },
      {
       "tipo": "p",
-      "html": "Il guardaroba ufficiale (6 €, 8.000 posti) si prenotava online fino al 1° novembre ed è <b>esaurito</b>: il giorno della gara non si può acquistare. Chi l'ha prenotato ha l'icona di una gruccia sul pettorale; è sull'Avinguda del Professor López Piñero, accanto all'Umbracle, uno zaino o un trolley da cabina a testa. {{hotel:deposito_nota}}"
+      "html": "Il guardaroba ufficiale (6 €, 8.000 posti) si prenotava online fino al 1° novembre ed è <b>esaurito</b>: il giorno della gara non si può acquistare. Chi l'ha prenotato ha l'icona di una gruccia sul pettorale; è sull'Avinguda del Professor López Piñero, accanto all'Umbracle, aperto domenica dalle <b>6:30 alle 16:00</b>: uno zaino, una borsa o un trolley da cabina a testa, nella tenda assegnata al tuo numero di pettorale (l'adesivo per la borsa è nella busta del pettorale). {{hotel:deposito_nota}}"
      },
      {
       "tipo": "h3",
@@ -306,7 +324,11 @@
      },
      {
       "tipo": "p",
-      "html": "La partenza è scaglionata in <b>nove ondate</b>, dalle 8:15 alle 9:35, e il tuo cajón dipende dal tempo accreditato all'iscrizione: è stampato sul pettorale. Sistemati nel tuo cajón: si può arretrare, mai avanzare. Il tempo ufficiale è quello <b>netto</b>, dal tuo passaggio sulla linea di partenza. L'orario di apertura dei cajones sarà nella Race Guide ufficiale: lo aggiungiamo appena esce."
+      "html": "La partenza è scaglionata in <b>nove ondate</b>, dalle 8:15 alle 9:35, e il tuo cajón dipende dal tempo accreditato all'iscrizione: è stampato sul pettorale. Sistemati nel tuo cajón: si può arretrare, mai avanzare. Il tempo ufficiale è quello <b>netto</b>, dal tuo passaggio sulla linea di partenza."
+     },
+     {
+      "tipo": "p",
+      "html": "I cajones <b>aprono alle 7:15</b>: per entrare servono <b>pettorale e braccialetto</b> e all'ingresso ci sono i controlli di sicurezza, quindi arriva con margine. Ogni cajón ha i suoi ingressi, segnati con il suo colore, su entrambi i lati del viale (<a href='https://www.valenciaciudaddelrunning.com/wp-content/uploads/2026/11/plano-boxes-a3.pdf' target='_blank' rel='noopener'>pianta ufficiale degli accessi</a>); i tre punti in cui il viale si può attraversare chiudono alle 8:00 (vicino alla partenza), alle 8:25 (tra i cajones 6 e 7) e alle 8:55 (tra il 9 e il 10). Tra il deposito borse e i cajones più lontani ci sono <b>navette gratuite</b> dalle 7:00 alle 9:30, con tre fermate lungo Calle Antonio Ferrandis: si sale mostrando il pettorale. La partenza chiude 15 minuti dopo l'ultimo sparo."
      },
      {
       "tipo": "tabella",
@@ -352,7 +374,7 @@
         "<b>9:15</b>"
        ],
        [
-        "<span class='pallino' style='background:#FFFFFF;border-color:#1D4F91'></span>10 bianco bordato di blu",
+        "<span class='pallino' style='background:radial-gradient(circle,#1D4F91 0 38%,#FFFFFF 42%);border-color:#1D4F91'></span>10 bianco a pois blu",
         "3h56:00 – 4h09:59",
         "<b>9:25</b>"
        ],
@@ -366,13 +388,34 @@
      },
      {
       "tipo": "p",
-      "html": "In gara ci sono i <b>pacer MSC</b> («Prácticos»), con un cartello ben visibile con il tempo finale: mettiti dietro quello del tuo obiettivo e lasciati portare. Il <b>tempo massimo</b> è di 5 ore e 30 minuti dal tuo passaggio sulla linea di partenza; chi passa al <b>km 25 dopo le 12:57</b> deve consegnare il pettorale e lasciare il percorso."
+      "html": "In gara ci sono i <b>pacer MSC</b> («Prácticos»), con un cartello ben visibile con il tempo finale: mettiti dietro quello del tuo obiettivo e lasciati portare."
+     },
+     {
+      "tipo": "tabella",
+      "intestazione": [
+       "Pacer",
+       "Ondata"
+      ],
+      "righe": [
+       ["<b>2h50</b>", "8:15 e 8:25"],
+       ["<b>3h00</b>", "8:25 e 8:35"],
+       ["<b>3h15</b>", "8:45"],
+       ["<b>3h30</b>", "8:55"],
+       ["<b>3h45</b>", "9:15"],
+       ["<b>4h00</b>", "9:25"],
+       ["<b>4h15 · 4h30 · 5h00</b>", "9:35"]
+      ],
+      "nota": "Dalla Race Guide ufficiale 2026. Nell'ondata delle 9:05 non ci sono pacer."
+     },
+     {
+      "tipo": "p",
+      "html": "Il <b>tempo massimo</b> è di 5 ore e 30 minuti dal tuo passaggio sulla linea di partenza; chi passa al <b>km 25 dopo le 12:57</b> deve consegnare il pettorale e lasciare il percorso. La gara si chiude alle 15:24."
      },
      {
       "tipo": "box",
       "stile": "kirun",
       "titolo": "Checklist della vigilia",
-      "html": "<ul><li>Pettorale sul davanti della maglia con <b>quattro spille</b>, chip sul retro: non piegarlo. Sul retro scrivi telefono di emergenza, patologie e gruppo sanguigno.</li><li>Scarpe e calze già usate in allenamento. All'alba di inizio dicembre a Valencia fa fresco: un vecchio strato da togliere prima del via.</li><li>Gel o integrazione già provati: sul percorso trovi acqua e Aquarius a ogni ristoro e i gel Enervit ai km 16,2, 25,8 e 34.</li><li>Telefono carico e un documento, se non li lasci in hotel.</li><li>{{hotel:checklist_hotel}}</li></ul>"
+      "html": "<ul><li>Pettorale sul davanti della maglia con <b>quattro spille</b>, chip sul retro: non piegarlo. Sul retro scrivi telefono di emergenza, patologie e gruppo sanguigno.</li><li><b>Braccialetto ufficiale</b> al polso: senza non entri nel cajón e non ritiri la medaglia.</li><li>Scarpe e calze già usate in allenamento. All'alba di inizio dicembre a Valencia fa fresco: un vecchio strato da togliere prima del via.</li><li>Gel o integrazione già provati: sul percorso trovi acqua e Aquarius a ogni ristoro e i gel Enervit ai km 16,2, 25,8 e 34.</li><li>Telefono carico e un documento, se non li lasci in hotel.</li><li>{{hotel:checklist_hotel}}</li></ul>"
      }
     ]
    },
@@ -388,7 +431,7 @@
      {
       "tipo": "ul",
       "voci": [
-       "<b>km 0–4</b> · Dal <b>Pont de Montolivet</b> subito verso il mare: Avinguda de Balears, la zona del porto e della <b>Marina de València</b>, poi a nord dietro la spiaggia fino a Calle Eugenia Viñes, alla Malvarrosa.",
+       "<b>km 0–4</b> · Dalla <b>Plaça de la Marató</b> sul <b>Pont de Montolivet</b>, che si attraversa su entrambe le carreggiate, poi subito verso il mare: Avinguda de Balears, la zona del porto e della <b>Marina de València</b>, poi a nord dietro la spiaggia fino a Calle Eugenia Viñes, alla Malvarrosa.",
        "<b>km 5–8</b> · L'<b>Avinguda dels Tarongers</b>, il grande viale della zona universitaria, verso l'interno fino a Plaza Emilio Attard.",
        "<b>km 9–13</b> · Il giro a nord: Avinguda de Catalunya, Ronda Nord, Avinguda d'Alfahuir, poi di nuovo verso sud per Calle Dolores Marqués e Calle General Elio, fino ai <b>Jardins del Real</b> (Viveros).",
        "<b>km 14–20</b> · Il Paseo de la Alameda, l'Avinguda d'Aragó accanto allo <b>stadio di Mestalla</b>, l'Avinguda de Blasco Ibáñez e Calle Ramón Llull, poi ancora l'Avinguda dels Tarongers verso il mare. Primo gel Enervit al km 16,2.",
@@ -401,10 +444,11 @@
      {
       "tipo": "ul",
       "voci": [
-       "<b>Ristori</b> ai km 5,5 · 10 · 14,5 · 18,7 · 23 · 28,3 · 33,1 · 37,1 · 40,4 e all'arrivo, con acqua Aquabona in bottiglietta da 33 cl e Aquarius in bicchiere; dal km 23 anche frutta. A ogni ristoro ci sono bagni e servizio medico.",
-       "<b>Gel Enervit</b>, con e senza caffeina, ai km 16,2 · 25,8 · 34 (Red Point). <b>Assistenza rapida</b> della Farmacia Ribera, con vaselina e spray antidolorifico, ai km 24,5 · 29,5 · 34,2 e dopo l'arrivo.",
+       "<b>Ristori</b> ai km 5,5 · 10 · 14,5 · 18,7 · 23 · 28,3 · 33,1 · 37,1 · 40,4, con acqua Aquabona in bottiglietta da 33 cl e Aquarius in bicchiere; dal km 23 anche banane e albicocche secche. All'arrivo acqua in bottiglia da 50 cl e Aquarius in lattina. A ogni ristoro ci sono bagni e servizio medico.",
+       "<b>Gel Enervit</b>, con e senza caffeina, ai km 16,2 · 25,8 · 34 (Red Point). <b>Assistenza rapida</b> della Farmacia Ribera, con vaselina e spray antidolorifico, ai km 24,5 · 29,5 · 34,2.",
        "<b>Tabella dei passaggi</b>: il PDF ufficiale indica per ogni chilometro l'orario di passaggio del primo e dell'ultimo runner. Giralo a chi ti viene a vedere: sa in che fascia oraria cercarti.",
-       "<b>Foto</b>: Marathon Photos scatta lungo il percorso; le foto si cercano per numero di pettorale su marathonphotos.live, dove si scarica gratis anche il diploma."
+       "<b>Foto</b>: Marathon Photos scatta lungo il percorso; le foto si cercano per numero di pettorale su marathonphotos.live, dove si scarica gratis anche il diploma.",
+       "<b>App ufficiale</b> della Valencia Marathon: chi ti accompagna può seguirti in tempo reale inserendo il tuo numero di pettorale · <a href='https://www.valenciaciudaddelrunning.com/en/marathon/download-app/' target='_blank' rel='noopener'>scarica l'app</a>"
       ]
      },
      {
@@ -430,12 +474,14 @@
      {
       "tipo": "ul",
       "voci": [
-       "Continua a camminare oltre la linea: nell'area dopo l'arrivo ricevi la <b>medaglia</b> (spetta a chi arriva entro il tempo massimo) e la <b>sacca del finisher</b> con barretta proteica Enervit, acqua Aquabona, Aquarius, banane delle Canarie e kaki.",
-       "<b>Incisione della medaglia</b>: se l'hai acquistata con l'iscrizione è segnata sul pettorale; altrimenti si paga sul posto, accanto al deposito borse sull'Avinguda del Professor López Piñero.",
+       "Continua a camminare oltre la linea: nell'area dopo l'arrivo ricevi la <b>medaglia</b> (spetta a chi arriva entro il tempo massimo; per ritirarla servono pettorale e braccialetto) e la <b>sacca del finisher</b> con barretta proteica Enervit, acqua Aquabona, Aquarius, banane delle Canarie e kaki.",
+       "<b>Incisione della medaglia</b>: se l'hai acquistata con l'iscrizione è segnata sul pettorale con l'icona di una medaglia; altrimenti si paga sul posto dopo la gara, <b>20 €</b> in contanti o con carta. Il servizio è nell'area del deposito borse, sull'Avinguda del Professor López Piñero: tieni il pettorale ben visibile.",
+       "<b>Poncho</b>: lo riceve solo chi l'ha prenotato con l'iscrizione (è segnato sul pettorale), prima del secondo ristoro dopo l'arrivo. Il giorno della gara non si può acquistare.",
+       "<b>Punti d'incontro</b> per ritrovarti con chi ti accompagna: <b>A</b> nei giardini accanto alla rotonda del centro commerciale Aqua, <b>B</b> accanto al centro commerciale El Saler, <b>C</b> alla rotonda del Palau de les Arts.",
        "<b>Docce</b> per tutti i runner dalle 10:00 alle 17:00 alla piscina municipale di San Luis.",
        "{{hotel:arrivo_rientro}}",
        "<b>Ore 17:00 · foto con la medaglia</b>: ci ritroviamo alla <b>Terrazza dell'Umbracle</b>, alla Città delle Arti e delle Scienze, per la foto di gruppo KiRun con la medaglia al collo · <a href='https://www.google.com/maps/search/?api=1&query=L%27Umbracle+Valencia' target='_blank' rel='noopener'>apri in Google Maps</a>",
-       "Risultati ufficiali sul sito dell'organizzatore; foto e diploma su marathonphotos.live."
+       "Risultati sul sito dell'organizzatore e nell'app ufficiale da domenica pomeriggio (quelli dell'app sono provvisori); foto e diploma su marathonphotos.live."
       ]
      }
     ]
@@ -455,7 +501,7 @@
        "{{hotel:citta_metro}}",
        "<b>Autobus EMT</b>: rete fitta, si paga a bordo con carta contactless; l'app EMT València mostra gli orari in tempo reale.",
        "<b>A piedi e in bici</b>: il centro storico si gira a piedi; i Giardini del Turia collegano la Città delle Arti al centro in 30–40 minuti di passeggiata, e la città è piena di piste ciclabili (bici condivise Valenbisi).",
-       "<b>Taxi</b> alle fermate e con le app (Cabify, Uber, FREE NOW); tariffe contenute. Domenica mattina molte strade intorno al percorso sono chiuse."
+       "<b>Taxi</b> alle fermate e con le app (Cabify, Uber, FREE NOW); tariffe contenute. Domenica mattina molte strade intorno al percorso sono chiuse; la metro parte dalle 6:00 e la fermata più vicina ai cajones è Amado Granell-Montolivet, sulla linea 10."
       ]
      },
      {
@@ -605,11 +651,11 @@
    "in_breve": [
     {
      "k": "Race",
-     "v": "<b>Sunday 6 December 2026</b>, wave starts from 8:15 (corrals 1–3) to 9:35 (corral 11)"
+     "v": "<b>Sunday 6 December 2026</b>, wave starts from 8:15 (corrals 1–3) to 9:35 (corral 11); corrals open from 7:15"
     },
     {
      "k": "Start and finish",
-     "v": "City of Arts and Sciences: start on the Pont de Montolivet, finish on the blue walkway over the lake, in front of the Hemisfèric"
+     "v": "City of Arts and Sciences: start at Plaça de la Marató, heading for the Pont de Montolivet; finish on the blue walkway over the lake, in front of the Hemisfèric"
     },
     {
      "k": "Expo",
@@ -646,6 +692,10 @@
      "url": "https://www.valenciaciudaddelrunning.com/en/marathon/maraton/"
     },
     {
+     "label": "Official 2026 Race Guide",
+     "url": "https://www.valenciaciudaddelrunning.com/en/marathon/race-guide/"
+    },
+    {
      "label": "2026 regulations",
      "url": "https://www.valenciaciudaddelrunning.com/en/marathon/regulations-valencia-marathon/"
     },
@@ -660,6 +710,14 @@
     {
      "label": "2026 split times (PDF)",
      "url": "https://www.valenciaciudaddelrunning.com/wp-content/uploads/2026/11/tiempos-de-paso-42k-valencia-2026.pdf"
+    },
+    {
+     "label": "Corral access plan (PDF)",
+     "url": "https://www.valenciaciudaddelrunning.com/wp-content/uploads/2026/11/plano-boxes-a3.pdf"
+    },
+    {
+     "label": "Official app",
+     "url": "https://www.valenciaciudaddelrunning.com/en/marathon/download-app/"
     },
     {
      "label": "Race services",
@@ -688,11 +746,11 @@
      },
      {
       "tipo": "p",
-      "html": "The course is <b>almost perfectly flat</b>, barely 16 metres between its lowest and highest points. It starts on the <b>Pont de Montolivet</b>, next to the City of Arts and Sciences, heads straight for the sea and the university district, loops through the northern neighbourhoods, returns to the coast through the <b>Cabanyal</b>, enters the <b>old town</b> under the Torres de Serranos, makes a wide loop west to the Bioparc and finishes on the <b>blue walkway</b> floating over the lake of the City of Arts, in front of the Hemisfèric."
+      "html": "The course is <b>almost perfectly flat</b>, barely 16 metres between its lowest and highest points. It starts at <b>Plaça de la Marató</b>, next to the City of Arts and Sciences, crosses the Pont de Montolivet, heads straight for the sea and the university district, loops through the northern neighbourhoods, returns to the coast through the <b>Cabanyal</b>, enters the <b>old town</b> under the Torres de Serranos, makes a wide loop west to the Bioparc and finishes on the <b>blue walkway</b> floating over the lake of the City of Arts, in front of the Hemisfèric."
      },
      {
       "tipo": "p",
-      "html": "In this guide you will find the practical information for the weekend: hotel, KiRun support, the Saturday with us, bib collection, start corrals, course, after the race and a mini guide to the city. Times and rules come from the official website (2026 regulations, Expo page, 2026 course map and split times), checked on 22 November. The <b>official 2026 Race Guide</b> has not been published yet: we will update this guide when it comes out. Always check the <b>official links</b> in the side panel."
+      "html": "In this guide you will find the practical information for the weekend: hotel, KiRun support, the Saturday with us, bib collection, start corrals, course, after the race and a mini guide to the city. Times and rules come from the <b>official 2026 Race Guide</b> and the organiser's website (regulations, Expo page, course map and split times), checked on 29 November. Always check the <b>official links</b> in the side panel."
      },
      {
       "tipo": "box",
@@ -768,7 +826,7 @@
      },
      {
       "tipo": "p",
-      "html": "If you do not have your bib yet, remember that the Expo <b>closes at 19:00 on Saturday</b> (avoid 12:00–14:00 and 17:00–19:00) and nothing is handed out on Sunday. Then an easy afternoon, an <b>early carb-based dinner</b> (book ahead: on marathon Saturday restaurants are full; and in Valencia paella is a lunch dish, not dinner) and getting your bib and kit ready. {{hotel:sabato_sera}}"
+      "html": "If you do not have your bib yet, remember that the Expo <b>closes at 19:00 on Saturday</b> (avoid 12:00–14:00 and 17:00–18:00) and nothing is handed out on Sunday. Then an easy afternoon, an <b>early carb-based dinner</b> (book ahead: on marathon Saturday restaurants are full; and in Valencia paella is a lunch dish, not dinner) and getting your bib and kit ready. {{hotel:sabato_sera}}"
      }
     ]
    },
@@ -805,11 +863,15 @@
        },
        {
         "k": "Opening hours",
-        "v": "Thursday 3 December <b>17:00–21:00</b> · Friday 4 <b>9:00–21:00</b> · Saturday 5 <b>9:00–19:00</b>. Busiest times to avoid: 12:00–14:00 and 17:00–19:00."
+        "v": "Thursday 3 December <b>17:00–21:00</b> · Friday 4 <b>9:00–21:00</b> · Saturday 5 <b>9:00–19:00</b>. Busiest times to avoid: Friday 18:00–20:00; Saturday 12:00–14:00 and 17:00–18:00."
        },
        {
         "k": "By public transport",
         "v": "<b>Tram line 4</b> to the main entrance of the fair; <b>EMT bus 62</b> (Benimàmet – Estació del Nord), every 10–15 minutes on weekdays. From the airport it is about ten minutes by taxi."
+       },
+       {
+        "k": "Left luggage",
+        "v": "At the entrance to the hall, <b>3 €</b>: leave your suitcase, visit the Expo and pick it up on the way out."
        },
        {
         "k": "From the hotel",
@@ -824,12 +886,14 @@
      {
       "tipo": "ul",
       "voci": [
-       "Bring an <b>original ID document</b> and keep your registration confirmation email handy. If the organiser sends a <b>QR code</b> for collection (for the October half marathon it arrived by email on the Thursday before the race), check your spam folder too; if nothing has arrived in the days before you leave, write to us.",
+       "To collect your bib you need the <b>QR code</b> and a <b>valid, original ID document</b>. The QR code is in the email with your bib number, which the organiser resends on <b>Wednesday 2 December</b> to the address used for registration: check your spam folder too. If you have not received it by Thursday, write to us.",
+       "With your bib you get the <b>official wristband</b>: on Sunday you need it, together with your bib, to <b>enter your corral</b> and to <b>collect your medal</b>. Do not leave it at the hotel.",
+       "You also get a reusable <b>Metrovalencia card</b> with <b>four free trips</b> on metro and tram in zone AB+, airport included, valid from Friday 4 to Monday 7 December.",
        "With your bib you get the <b>runner's bag</b> with sponsor products: Importaco nuts, Central Lechera Asturiana milk, ColaCao, Nocilla bars, Brillante quinoa, Meléndez microwave potatoes, chewing gum, sweets and a sachet of Vithas vaseline.",
-       "The <b>chip</b> is on the back of the bib: the regulations ask you to check it at the chip check stand at the Expo. Also on the back, write your <b>emergency phone number, any medical conditions and your blood group</b>.",
+       "The <b>chip</b> is attached to the bib and already activated; if you wish, you can have it checked at the chip check point near the Expo exit. On the back of the bib write your <b>emergency phone number, any medical conditions and your blood group</b>: as a contact choose, if you can, someone who will be in Valencia that day.",
        "<b>Can't make it to the Expo?</b> Someone else can collect your bib if you authorise them in the <a href='https://tickets.valenciaciudaddelrunning.com/#/EN/servicios' target='_blank' rel='noopener'>Runner's Area</a>. If you need this, <b>contact us</b> and we will tell you who to authorise.",
-       "Corral changes and name changes are possible in the Runner's Area until <b>26 November</b>, for 25 €; from 27 November nothing can be changed, not even at the Expo.",
-       "Bring <b>four safety pins</b> from home for your bib."
+       "Corral and name <b>can no longer be changed</b>, not even at the Expo.",
+       "Ask for <b>safety pins</b> for your bib when you collect your T-shirt at the Expo."
       ]
      }
     ]
@@ -841,7 +905,7 @@
     "blocchi": [
      {
       "tipo": "p",
-      "html": "Both start and finish are at the <b>City of Arts and Sciences</b>: you start on the <b>Pont de Montolivet</b> and finish on the blue walkway over the lake, in front of the <b>Hemisfèric</b>. The corrals line up behind the start; bag drop, medal engraving and the post-finish area are on <b>Avinguda del Professor López Piñero</b>, next to the Umbracle."
+      "html": "Both start and finish are at the <b>City of Arts and Sciences</b>: you start at <b>Plaça de la Marató</b>, heading for the Pont de Montolivet, and finish on the blue walkway over the lake, in front of the <b>Hemisfèric</b>. The corrals line up behind the start, stretching for over a kilometre along Avinguda dels Germans Maristes; bag drop, medal engraving and the post-finish area are on <b>Avinguda del Professor López Piñero</b>, next to the Umbracle."
      },
      {
       "tipo": "hotel_blocchi",
@@ -853,7 +917,7 @@
      },
      {
       "tipo": "p",
-      "html": "The official bag drop (6 €, 8,000 places) had to be booked online by 1 November and is <b>sold out</b>: it cannot be bought on race day. If you booked it, your bib shows a coat-hanger icon; it is on Avinguda del Professor López Piñero, next to the Umbracle, one backpack or cabin bag per runner. {{hotel:deposito_nota}}"
+      "html": "The official bag drop (6 €, 8,000 places) had to be booked online by 1 November and is <b>sold out</b>: it cannot be bought on race day. If you booked it, your bib shows a coat-hanger icon; it is on Avinguda del Professor López Piñero, next to the Umbracle, open on Sunday from <b>6:30 to 16:00</b>: one backpack, bag or cabin suitcase per runner, in the tent assigned to your bib number (the sticker for your bag is in the bib envelope). {{hotel:deposito_nota}}"
      },
      {
       "tipo": "h3",
@@ -861,7 +925,11 @@
      },
      {
       "tipo": "p",
-      "html": "The start is split into <b>nine waves</b>, from 8:15 to 9:35, and your corral depends on the time accredited at registration: it is printed on your bib. Go to your own corral: you may move back, never forward. The official time is <b>net time</b>, from when you cross the start line. Corral opening times will be in the official Race Guide: we will add them as soon as it is out."
+      "html": "The start is split into <b>nine waves</b>, from 8:15 to 9:35, and your corral depends on the time accredited at registration: it is printed on your bib. Go to your own corral: you may move back, never forward. The official time is <b>net time</b>, from when you cross the start line."
+     },
+     {
+      "tipo": "p",
+      "html": "The corrals <b>open at 7:15</b>: to get in you need your <b>bib and wristband</b>, and there are security checks at the entrance, so arrive with time to spare. Each corral has its own entrances, marked in its colour, on both sides of the avenue (<a href='https://www.valenciaciudaddelrunning.com/wp-content/uploads/2026/11/plano-boxes-a3.pdf' target='_blank' rel='noopener'>official access plan</a>); the three points where the avenue can be crossed close at 8:00 (near the start), 8:25 (between corrals 6 and 7) and 8:55 (between 9 and 10). <b>Free shuttle buses</b> run between the bag drop and the farthest corrals from 7:00 to 9:30, with three stops along Calle Antonio Ferrandis: show your bib to board. The start closes 15 minutes after the last gun."
      },
      {
       "tipo": "tabella",
@@ -907,7 +975,7 @@
         "<b>9:15</b>"
        ],
        [
-        "<span class='pallino' style='background:#FFFFFF;border-color:#1D4F91'></span>10 white with blue border",
+        "<span class='pallino' style='background:radial-gradient(circle,#1D4F91 0 38%,#FFFFFF 42%);border-color:#1D4F91'></span>10 white with blue dots",
         "3:56:00 – 4:09:59",
         "<b>9:25</b>"
        ],
@@ -921,13 +989,34 @@
      },
      {
       "tipo": "p",
-      "html": "The <b>MSC pacers</b> («Prácticos») run with a highly visible banner showing their finish time: get behind the one for your target and let them carry you. The <b>time limit</b> is 5 hours 30 minutes from when you cross the start line; anyone passing <b>km 25 after 12:57</b> must hand in their bib and leave the course."
+      "html": "The <b>MSC pacers</b> («Prácticos») run with a highly visible banner showing their finish time: get behind the one for your target and let them carry you."
+     },
+     {
+      "tipo": "tabella",
+      "intestazione": [
+       "Pacer",
+       "Wave"
+      ],
+      "righe": [
+       ["<b>2:50</b>", "8:15 and 8:25"],
+       ["<b>3:00</b>", "8:25 and 8:35"],
+       ["<b>3:15</b>", "8:45"],
+       ["<b>3:30</b>", "8:55"],
+       ["<b>3:45</b>", "9:15"],
+       ["<b>4:00</b>", "9:25"],
+       ["<b>4:15 · 4:30 · 5:00</b>", "9:35"]
+      ],
+      "nota": "From the official 2026 Race Guide. There are no pacers in the 9:05 wave."
+     },
+     {
+      "tipo": "p",
+      "html": "The <b>time limit</b> is 5 hours 30 minutes from when you cross the start line; anyone passing <b>km 25 after 12:57</b> must hand in their bib and leave the course. The race closes at 15:24."
      },
      {
       "tipo": "box",
       "stile": "kirun",
       "titolo": "Race-eve checklist",
-      "html": "<ul><li>Bib on the front of your top with <b>four safety pins</b>, chip on the back: do not fold it. On the back write your emergency number, medical conditions and blood group.</li><li>Shoes and socks you have already trained in. At dawn in early December Valencia is chilly: an old layer to throw off before the start.</li><li>Gels or fuel you have already tested: on the course there are water and Aquarius at every aid station and Enervit gels at km 16.2, 25.8 and 34.</li><li>Charged phone and an ID, unless you leave them at the hotel.</li><li>{{hotel:checklist_hotel}}</li></ul>"
+      "html": "<ul><li>Bib on the front of your top with <b>four safety pins</b>, chip on the back: do not fold it. On the back write your emergency number, medical conditions and blood group.</li><li><b>Official wristband</b> on your wrist: without it you cannot enter your corral or collect your medal.</li><li>Shoes and socks you have already trained in. At dawn in early December Valencia is chilly: an old layer to throw off before the start.</li><li>Gels or fuel you have already tested: on the course there are water and Aquarius at every aid station and Enervit gels at km 16.2, 25.8 and 34.</li><li>Charged phone and an ID, unless you leave them at the hotel.</li><li>{{hotel:checklist_hotel}}</li></ul>"
      }
     ]
    },
@@ -943,7 +1032,7 @@
      {
       "tipo": "ul",
       "voci": [
-       "<b>km 0–4</b> · From the <b>Pont de Montolivet</b> straight towards the sea: Avinguda de Balears, the port and the <b>Marina de València</b>, then north behind the beach to Calle Eugenia Viñes, in Malvarrosa.",
+       "<b>km 0–4</b> · From <b>Plaça de la Marató</b> onto the <b>Pont de Montolivet</b>, crossed on both carriageways, then straight towards the sea: Avinguda de Balears, the port and the <b>Marina de València</b>, then north behind the beach to Calle Eugenia Viñes, in Malvarrosa.",
        "<b>km 5–8</b> · <b>Avinguda dels Tarongers</b>, the big avenue of the university district, inland to Plaza Emilio Attard.",
        "<b>km 9–13</b> · The northern loop: Avinguda de Catalunya, Ronda Nord, Avinguda d'Alfahuir, then south again along Calle Dolores Marqués and Calle General Elio to the <b>Jardins del Real</b> (Viveros).",
        "<b>km 14–20</b> · Paseo de la Alameda, Avinguda d'Aragó next to the <b>Mestalla stadium</b>, Avinguda de Blasco Ibáñez and Calle Ramón Llull, then Avinguda dels Tarongers again towards the sea. First Enervit gel at km 16.2.",
@@ -956,10 +1045,11 @@
      {
       "tipo": "ul",
       "voci": [
-       "<b>Aid stations</b> at km 5.5 · 10 · 14.5 · 18.7 · 23 · 28.3 · 33.1 · 37.1 · 40.4 and at the finish, with Aquabona water in 33 cl bottles and Aquarius in cups; fruit too from km 23. Every aid station has toilets and medical staff.",
-       "<b>Enervit gels</b>, with and without caffeine, at km 16.2 · 25.8 · 34 (Red Points). <b>Rapid assistance</b> by Farmacia Ribera, with vaseline and pain-relief spray, at km 24.5 · 29.5 · 34.2 and after the finish.",
+       "<b>Aid stations</b> at km 5.5 · 10 · 14.5 · 18.7 · 23 · 28.3 · 33.1 · 37.1 · 40.4, with Aquabona water in 33 cl bottles and Aquarius in cups; bananas and dried apricots too from km 23. At the finish, water in 50 cl bottles and Aquarius in cans. Every aid station has toilets and medical staff.",
+       "<b>Enervit gels</b>, with and without caffeine, at km 16.2 · 25.8 · 34 (Red Points). <b>Rapid assistance</b> by Farmacia Ribera, with vaseline and pain-relief spray, at km 24.5 · 29.5 · 34.2.",
        "<b>Split-time table</b>: the official PDF gives, for every kilometre, the passing time of the first and last runners. Send it to whoever is coming to watch: they will know when to look for you.",
-       "<b>Photos</b>: Marathon Photos shoots along the course; search by bib number on marathonphotos.live, where you can also download your certificate for free."
+       "<b>Photos</b>: Marathon Photos shoots along the course; search by bib number on marathonphotos.live, where you can also download your certificate for free.",
+       "<b>Official app</b> of the Valencia Marathon: whoever is with you can follow you live by entering your bib number · <a href='https://www.valenciaciudaddelrunning.com/en/marathon/download-app/' target='_blank' rel='noopener'>download the app</a>"
       ]
      },
      {
@@ -985,12 +1075,14 @@
      {
       "tipo": "ul",
       "voci": [
-       "Keep walking past the line: in the post-finish area you receive your <b>medal</b> (for everyone finishing within the time limit) and the <b>finisher's bag</b> with an Enervit protein bar, Aquabona water, Aquarius, Canary Island bananas and persimmon.",
-       "<b>Medal engraving</b>: if you bought it with your entry it is marked on your bib; otherwise you pay on the spot, next to the bag drop on Avinguda del Professor López Piñero.",
+       "Keep walking past the line: in the post-finish area you receive your <b>medal</b> (for everyone finishing within the time limit; you need your bib and wristband to collect it) and the <b>finisher's bag</b> with an Enervit protein bar, Aquabona water, Aquarius, Canary Island bananas and persimmon.",
+       "<b>Medal engraving</b>: if you bought it with your entry it is marked on your bib with a medal icon; otherwise you pay on the spot after the race, <b>20 €</b> in cash or by card. The service is in the bag drop area, on Avinguda del Professor López Piñero: keep your bib clearly visible.",
+       "<b>Ponchos</b>: only for those who booked one with their entry (it is marked on the bib), handed out before the second post-finish refreshment point. They cannot be bought on race day.",
+       "<b>Meeting points</b> to find whoever is with you: <b>A</b> in the gardens next to the Aqua shopping centre roundabout, <b>B</b> next to the El Saler shopping centre, <b>C</b> at the Palau de les Arts roundabout.",
        "<b>Showers</b> for all runners from 10:00 to 17:00 at the San Luis municipal swimming pool.",
        "{{hotel:arrivo_rientro}}",
        "<b>17:00 · medal photo</b>: we meet on the <b>Umbracle Terrace</b>, at the City of Arts and Sciences, for the KiRun group photo with your medal round your neck · <a href='https://www.google.com/maps/search/?api=1&query=L%27Umbracle+Valencia' target='_blank' rel='noopener'>open in Google Maps</a>",
-       "Official results on the organiser's website; photos and certificate on marathonphotos.live."
+       "Results on the organiser's website and in the official app from Sunday afternoon (app results are provisional); photos and certificate on marathonphotos.live."
       ]
      }
     ]
@@ -1010,7 +1102,7 @@
        "{{hotel:citta_metro}}",
        "<b>EMT buses</b>: a dense network, pay on board with a contactless card; the EMT València app shows real-time times.",
        "<b>On foot and by bike</b>: the old town is best on foot; the Turia Gardens link the City of Arts to the centre in a 30–40 minute walk, and the city is full of cycle lanes (Valenbisi bike sharing).",
-       "<b>Taxis</b> at the ranks and through apps (Cabify, Uber, FREE NOW); fares are reasonable. On Sunday morning many streets around the course are closed."
+       "<b>Taxis</b> at the ranks and through apps (Cabify, Uber, FREE NOW); fares are reasonable. On Sunday morning many streets around the course are closed; the metro runs from 6:00 and the nearest stop to the corrals is Amado Granell-Montolivet, on line 10."
       ]
      },
      {
@@ -1156,12 +1248,12 @@
     "percorso_hotel": "<b>Partenza e arrivo sono a pochi minuti a piedi dal tuo hotel</b>: chi ti accompagna può vederti partire e arrivare.",
     "arrivo_rientro": "<b>Rientro in hotel a piedi</b>: dall'uscita della zona runner all'Holiday Inn Express sono circa 400 metri, la strada te la indichiamo noi.",
     "deposito_nota": "Dall'Holiday Inn Express non ti serve: lascia tutto in camera.",
-    "checklist_hotel": "Domenica mattina resti in camera fino a pochi minuti prima dell'entrata in griglia, a circa 300 metri: la strada te la indichiamo noi.",
+    "checklist_hotel": "Domenica mattina esci dall'hotel circa 45 minuti prima dell'orario della tua ondata: il cajón è a 5–15 minuti a piedi e la strada te la indichiamo noi.",
     "ib_sabato_corsa": "8:30 corsa di gruppo dall'Holiday Inn Express",
      "sabato_corsa": "Ritrovo nella hall qualche minuto prima, in tenuta da corsa.",
     "tour_partenza": "Partenza di gruppo <b>dall'Holiday Inn Express alle 10:15</b>, con i mezzi pubblici o Uber.",
     "sabato_sera": "<b>Dalle 18:45 alle 19:45 lo staff è nella hall</b> per il punto della vigilia e le ultime domande.",
-    "citta_metro": "<b>Metro e tram</b> (Metrovalencia): dall'hotel la linea 10, fermata Oceanogràfic, porta in centro ad Alacant in una decina di minuti; da lì la stazione Xàtiva per le altre linee. Si paga con carta contactless ai tornelli o con la tessera ricaricabile.",
+    "citta_metro": "<b>Metro e tram</b> (Metrovalencia): dall'hotel la linea 10, fermata Oceanogràfic, porta in centro ad Alacant in una decina di minuti; da lì la stazione Xàtiva per le altre linee. Si paga con carta contactless ai tornelli o con la tessera ricaricabile; con il pettorale ricevi una tessera con <b>quattro viaggi gratuiti</b> in zona AB+, aeroporto compreso, valida da venerdì 4 a lunedì 7 dicembre.",
     "cac_distanza": "a cinque minuti dall'hotel",
     "gara_blocchi": [
      {
@@ -1170,11 +1262,11 @@
      },
      {
       "tipo": "p",
-      "html": "L'Holiday Inn Express Ciudad de las Ciencias è in una <b>posizione privilegiata</b>: potrai rimanere in hotel fino a pochi minuti prima dell'entrata in griglia. Non è previsto il deposito borse, ma la tua camera è probabilmente più vicina all'accesso delle griglie e al ritiro della borsa di quanto non sia il deposito borse stesso."
+      "html": "L'Holiday Inn Express Ciudad de las Ciencias è in una <b>posizione privilegiata</b>: i cajones sono a <b>5–15 minuti a piedi</b>, secondo la griglia che ti è stata assegnata, e puoi aspettare in camera fino al momento di uscire. Non è previsto il deposito borse, ma la tua camera è probabilmente più vicina all'accesso delle griglie e al ritiro della borsa di quanto non sia il deposito borse stesso."
      },
      {
       "tipo": "p",
-      "html": "Ti indicheremo come accedere alla griglia, che è a <b>circa 300 metri</b> dall'hotel, e la strada per rientrare in hotel a piedi, che dal punto di uscita della zona runner dista <b>circa 400 metri</b>. Non dovrai utilizzare alcun mezzo di trasporto."
+      "html": "Ti indicheremo l'ingresso del tuo cajón e la strada per rientrare in hotel a piedi, che dal punto di uscita della zona runner dista <b>circa 400 metri</b>. Non dovrai utilizzare alcun mezzo di trasporto. I cajones centrali sono i più vicini all'hotel; il 10 e l'11, in fondo al viale, sono a circa un chilometro. <b>Esci dall'hotel circa 45 minuti prima dell'orario della tua ondata</b>: alle 7:30 se parti alle 8:15, alle 8:50 se parti alle 9:35."
      }
     ],
     "chip_viaggio": "Viaggio: 4–7 dicembre",
@@ -1195,7 +1287,7 @@
      {
       "tipo": "ul",
       "voci": [
-       "<b>Passa subito dall'Expo</b>: Feria Valencia è a una decina di minuti di taxi dall'aeroporto. Ritiri pettorale e sacca con calma e poi prosegui verso l'hotel.",
+       "<b>Passa subito dall'Expo</b>: Feria Valencia è a una decina di minuti di taxi dall'aeroporto. Ritiri pettorale e sacca con calma (all'ingresso c'è il deposito bagagli, 3 €) e poi prosegui verso l'hotel.",
        "<b>Taxi</b>: dal piazzale degli arrivi, 20–25 minuti fino all'hotel; è la soluzione più semplice con i bagagli.",
        "<b>Metro</b>: linee <b>3 o 5</b> dalla stazione Aeroport fino a <b>Xàtiva</b> (circa 25 minuti), poi a piedi fino alla vicina stazione <b>Alacant</b> e linea <b>10</b> fino alla fermata <b>Oceanogràfic</b>, a pochi minuti a piedi dall'hotel. Biglietti alle macchinette o con carta contactless ai tornelli.",
        "<b>Ripartenza</b>: check-out entro le 12:00 di lunedì 7; il bagaglio si lascia in reception. Per l'aeroporto calcola 20–25 minuti di taxi, di più nelle ore di punta."
@@ -1220,7 +1312,7 @@
      },
      {
       "tipo": "p",
-      "html": "Per la maratona è una <b>posizione privilegiata</b>: l'accesso alle griglie è a circa 300 metri dall'hotel, l'uscita della zona runner a circa 400. Il giorno della gara non ti serve nessun mezzo di trasporto."
+      "html": "Per la maratona è una <b>posizione privilegiata</b>: i cajones sono a 5–15 minuti a piedi dall'hotel, secondo la griglia, e l'uscita della zona runner a circa 400 metri. Il giorno della gara non ti serve nessun mezzo di trasporto."
      },
      {
       "tipo": "link",
@@ -1243,7 +1335,7 @@
       "tipo": "ul",
       "voci": [
        "<b>Check-in</b> dalle 16:00, <b>check-out</b> entro le 12:00; prima e dopo il bagaglio si lascia in reception.",
-       "La colazione a buffet è inclusa. La mattina della gara è servita <b>dalle 5:45</b>: con la griglia a 300 metri hai tutto il tempo. Tieni comunque in camera qualcosa di collaudato (pane, banana, barretta)."
+       "La colazione a buffet è inclusa. La mattina della gara è servita <b>dalle 5:45</b>: con i cajones a pochi minuti a piedi hai tutto il tempo. Tieni comunque in camera qualcosa di collaudato (pane, banana, barretta)."
       ]
      }
     ],
@@ -1264,7 +1356,7 @@
        {
         "quando": "Dom 6",
         "titolo": "La maratona",
-        "html": "<p><b>Colazione dalle 5:45</b>, poi resti in hotel fino a pochi minuti prima di entrare in griglia, a circa 300 metri: la strada te la indichiamo noi. Partenze a ondate dalle <b>8:15</b> alle <b>9:35</b>, arrivo sulla passerella blu davanti all'Hemisfèric e rientro a piedi (circa 400 metri). <b>Alle 17:00 foto con la medaglia</b> alla Terrazza dell'Umbracle.</p>"
+        "html": "<p><b>Colazione dalle 5:45</b>, poi a piedi fino al tuo cajón, a 5–15 minuti dall'hotel: la strada te la indichiamo noi. Cajones aperti dalle 7:15, partenze a ondate dalle <b>8:15</b> alle <b>9:35</b>, arrivo sulla passerella blu davanti all'Hemisfèric e rientro a piedi (circa 400 metri). <b>Alle 17:00 foto con la medaglia</b> alla Terrazza dell'Umbracle.</p>"
        },
        {
         "quando": "Lun 7",
@@ -1336,12 +1428,12 @@
     "percorso_hotel": "<b>The start and finish are a few minutes' walk from your hotel</b>: whoever is with you can see you start and finish.",
     "arrivo_rientro": "<b>Walk back to the hotel</b>: from the runners' exit to the Holiday Inn Express it is about 400 metres, and we will show you the way.",
     "deposito_nota": "From the Holiday Inn Express you do not need it: leave everything in your room.",
-    "checklist_hotel": "On Sunday morning you stay in your room until a few minutes before entering your corral, about 300 metres away: we will show you the way.",
+    "checklist_hotel": "On Sunday morning leave the hotel about 45 minutes before your wave's start time: your corral is a 5–15 minute walk away and we will show you the way.",
     "ib_sabato_corsa": "8:30 group run from the Holiday Inn Express",
      "sabato_corsa": "Meet in the lobby a few minutes before, ready to run.",
     "tour_partenza": "Group departure <b>from the Holiday Inn Express at 10:15</b>, by public transport or Uber.",
     "sabato_sera": "<b>From 18:45 to 19:45 the staff are in the lobby</b> for the race-eve briefing and last questions.",
-    "citta_metro": "<b>Metro and tram</b> (Metrovalencia): from the hotel, line 10 from Oceanogràfic takes you to Alacant in the centre in about ten minutes; from there, Xàtiva station for the other lines. Pay with a contactless card at the gates or with the rechargeable card.",
+    "citta_metro": "<b>Metro and tram</b> (Metrovalencia): from the hotel, line 10 from Oceanogràfic takes you to Alacant in the centre in about ten minutes; from there, Xàtiva station for the other lines. Pay with a contactless card at the gates or with the rechargeable card; with your bib you get a card with <b>four free trips</b> in zone AB+, airport included, valid from Friday 4 to Monday 7 December.",
     "cac_distanza": "five minutes from the hotel",
     "sezione_hotel": [
      {
@@ -1350,7 +1442,7 @@
      },
      {
       "tipo": "p",
-      "html": "For the marathon it is a <b>prime location</b>: the corral entrance is about 300 metres from the hotel and the runners' exit about 400 metres. On race day you will not need any transport."
+      "html": "For the marathon it is a <b>prime location</b>: the corrals are a 5–15 minute walk from the hotel, depending on your corral, and the runners' exit is about 400 metres away. On race day you will not need any transport."
      },
      {
       "tipo": "link",
@@ -1373,7 +1465,7 @@
       "tipo": "ul",
       "voci": [
        "<b>Check-in</b> from 16:00, <b>check-out</b> by 12:00; luggage can be left at reception before and after.",
-       "Buffet breakfast is included. On race morning it is served <b>from 5:45</b>: with your corral 300 metres away you have plenty of time. Keep something you have tested in your room anyway (bread, banana, a bar)."
+       "Buffet breakfast is included. On race morning it is served <b>from 5:45</b>: with the corrals a few minutes' walk away you have plenty of time. Keep something you have tested in your room anyway (bread, banana, a bar)."
       ]
      }
     ],
@@ -1384,11 +1476,11 @@
      },
      {
       "tipo": "p",
-      "html": "The Holiday Inn Express Ciudad de las Ciencias is in a <b>prime location</b>: you can stay at the hotel until a few minutes before entering your corral. There is no bag drop for you, but your room is probably closer to the corral entrance and to the post-race area than the bag drop itself."
+      "html": "The Holiday Inn Express Ciudad de las Ciencias is in a <b>prime location</b>: the corrals are a <b>5–15 minute walk</b> away, depending on the corral you have been assigned, and you can wait in your room until it is time to leave. There is no bag drop for you, but your room is probably closer to the corral entrance and to the post-race area than the bag drop itself."
      },
      {
       "tipo": "p",
-      "html": "We will show you how to reach your corral, <b>about 300 metres</b> from the hotel, and the way back to the hotel on foot, <b>about 400 metres</b> from the runners' exit. You will not need any transport."
+      "html": "We will show you the entrance to your corral and the way back to the hotel on foot, <b>about 400 metres</b> from the runners' exit. You will not need any transport. The middle corrals are the nearest to the hotel; 10 and 11, at the far end of the avenue, are about a kilometre away. <b>Leave the hotel about 45 minutes before your wave's start time</b>: at 7:30 if you start at 8:15, at 8:50 if you start at 9:35."
      }
     ],
     "chip_viaggio": "Trip: 4–7 December",
@@ -1406,7 +1498,7 @@
      {
       "tipo": "ul",
       "voci": [
-       "<b>Go to the Expo straight away</b>: Feria Valencia is about ten minutes by taxi from the airport. Collect your bib and bag in peace, then head to the hotel.",
+       "<b>Go to the Expo straight away</b>: Feria Valencia is about ten minutes by taxi from the airport. Collect your bib and bag in peace (there is left luggage at the entrance, 3 €), then head to the hotel.",
        "<b>Taxi</b>: from the arrivals rank, 20–25 minutes to the hotel; the easiest option with luggage.",
        "<b>Metro</b>: lines <b>3 or 5</b> from Aeroport station to <b>Xàtiva</b> (about 25 minutes), then walk to the nearby <b>Alacant</b> station and take line <b>10</b> to <b>Oceanogràfic</b>, a few minutes' walk from the hotel. Tickets from the machines or with a contactless card at the gates.",
        "<b>Leaving</b>: check-out by 12:00 on Monday 7; luggage can be left at reception. Allow 20–25 minutes by taxi to the airport, more at rush hour."
@@ -1441,7 +1533,7 @@
        {
         "quando": "Sun 6",
         "titolo": "The marathon",
-        "html": "<p><b>Breakfast from 5:45</b>, then stay at the hotel until a few minutes before entering your corral, about 300 metres away: we will show you the way. Wave starts from <b>8:15</b> to <b>9:35</b>, finish on the blue walkway in front of the Hemisfèric and walk back (about 400 metres). <b>At 17:00 medal photo</b> on the Umbracle Terrace.</p>"
+        "html": "<p><b>Breakfast from 5:45</b>, then walk to your corral, 5–15 minutes from the hotel: we will show you the way. Corrals open from 7:15, wave starts from <b>8:15</b> to <b>9:35</b>, finish on the blue walkway in front of the Hemisfèric and walk back (about 400 metres). <b>At 17:00 medal photo</b> on the Umbracle Terrace.</p>"
        },
        {
         "quando": "Mon 7",
@@ -1512,12 +1604,12 @@
     "percorso_hotel": "<b>Partenza e arrivo sono a pochi minuti a piedi dal tuo hotel</b>: chi ti accompagna può vederti partire e arrivare.",
     "arrivo_rientro": "<b>Rientro in hotel a piedi</b>: dall'uscita della zona runner all'Holiday Inn Express sono circa 400 metri, la strada te la indichiamo noi.",
     "deposito_nota": "Dall'Holiday Inn Express non ti serve: lascia tutto in camera.",
-    "checklist_hotel": "Domenica mattina resti in camera fino a pochi minuti prima dell'entrata in griglia, a circa 300 metri: la strada te la indichiamo noi.",
+    "checklist_hotel": "Domenica mattina esci dall'hotel circa 45 minuti prima dell'orario della tua ondata: il cajón è a 5–15 minuti a piedi e la strada te la indichiamo noi.",
     "ib_sabato_corsa": "8:30 corsa di gruppo dall'Holiday Inn Express",
      "sabato_corsa": "Ritrovo nella hall qualche minuto prima, in tenuta da corsa.",
     "tour_partenza": "Partenza di gruppo <b>dall'Holiday Inn Express alle 10:15</b>, con i mezzi pubblici o Uber.",
     "sabato_sera": "<b>Dalle 18:45 alle 19:45 lo staff è nella hall</b> per il punto della vigilia e le ultime domande.",
-    "citta_metro": "<b>Metro e tram</b> (Metrovalencia): dall'hotel la linea 10, fermata Oceanogràfic, porta in centro ad Alacant in una decina di minuti; da lì la stazione Xàtiva per le altre linee. Si paga con carta contactless ai tornelli o con la tessera ricaricabile.",
+    "citta_metro": "<b>Metro e tram</b> (Metrovalencia): dall'hotel la linea 10, fermata Oceanogràfic, porta in centro ad Alacant in una decina di minuti; da lì la stazione Xàtiva per le altre linee. Si paga con carta contactless ai tornelli o con la tessera ricaricabile; con il pettorale ricevi una tessera con <b>quattro viaggi gratuiti</b> in zona AB+, aeroporto compreso, valida da venerdì 4 a lunedì 7 dicembre.",
     "cac_distanza": "a cinque minuti dall'hotel",
     "gara_blocchi": [
      {
@@ -1526,11 +1618,11 @@
      },
      {
       "tipo": "p",
-      "html": "L'Holiday Inn Express Ciudad de las Ciencias è in una <b>posizione privilegiata</b>: potrai rimanere in hotel fino a pochi minuti prima dell'entrata in griglia. Non è previsto il deposito borse, ma la tua camera è probabilmente più vicina all'accesso delle griglie e al ritiro della borsa di quanto non sia il deposito borse stesso."
+      "html": "L'Holiday Inn Express Ciudad de las Ciencias è in una <b>posizione privilegiata</b>: i cajones sono a <b>5–15 minuti a piedi</b>, secondo la griglia che ti è stata assegnata, e puoi aspettare in camera fino al momento di uscire. Non è previsto il deposito borse, ma la tua camera è probabilmente più vicina all'accesso delle griglie e al ritiro della borsa di quanto non sia il deposito borse stesso."
      },
      {
       "tipo": "p",
-      "html": "Ti indicheremo come accedere alla griglia, che è a <b>circa 300 metri</b> dall'hotel, e la strada per rientrare in hotel a piedi, che dal punto di uscita della zona runner dista <b>circa 400 metri</b>. Non dovrai utilizzare alcun mezzo di trasporto."
+      "html": "Ti indicheremo l'ingresso del tuo cajón e la strada per rientrare in hotel a piedi, che dal punto di uscita della zona runner dista <b>circa 400 metri</b>. Non dovrai utilizzare alcun mezzo di trasporto. I cajones centrali sono i più vicini all'hotel; il 10 e l'11, in fondo al viale, sono a circa un chilometro. <b>Esci dall'hotel circa 45 minuti prima dell'orario della tua ondata</b>: alle 7:30 se parti alle 8:15, alle 8:50 se parti alle 9:35."
      }
     ],
     "chip_viaggio": "Volo charter: 4–7 dicembre",
@@ -1607,7 +1699,7 @@
       "tipo": "box",
       "stile": "kirun",
       "titolo": "Con il volo charter ci pensiamo noi",
-      "html": "<p>Dall'aeroporto il transfer si ferma all'Expo per <b>un'ora</b>, il tempo di ritirare pettorale e sacca e fare un giro tra gli stand; poi si prosegue verso gli hotel. Tieni documento e conferma d'iscrizione nel bagaglio a mano.</p>"
+      "html": "<p>Dall'aeroporto il transfer si ferma all'Expo per <b>un'ora</b>, il tempo di ritirare pettorale e sacca e fare un giro tra gli stand; poi si prosegue verso gli hotel. Tieni documento e QR code del pettorale a portata di mano.</p>"
      }
     ],
     "sabato_avviso": [],
@@ -1618,7 +1710,7 @@
      },
      {
       "tipo": "p",
-      "html": "Per la maratona è una <b>posizione privilegiata</b>: l'accesso alle griglie è a circa 300 metri dall'hotel, l'uscita della zona runner a circa 400. Il giorno della gara non ti serve nessun mezzo di trasporto."
+      "html": "Per la maratona è una <b>posizione privilegiata</b>: i cajones sono a 5–15 minuti a piedi dall'hotel, secondo la griglia, e l'uscita della zona runner a circa 400 metri. Il giorno della gara non ti serve nessun mezzo di trasporto."
      },
      {
       "tipo": "link",
@@ -1641,7 +1733,7 @@
       "tipo": "ul",
       "voci": [
        "<b>Check-in</b> dalle 16:00, <b>check-out</b> entro le 12:00; prima e dopo il bagaglio si lascia in reception. Lunedì il transfer per l'aeroporto parte alle 15:00 dalla hall.",
-       "La colazione a buffet è inclusa. La mattina della gara è servita <b>dalle 5:45</b>: con la griglia a 300 metri hai tutto il tempo. Tieni comunque in camera qualcosa di collaudato (pane, banana, barretta)."
+       "La colazione a buffet è inclusa. La mattina della gara è servita <b>dalle 5:45</b>: con i cajones a pochi minuti a piedi hai tutto il tempo. Tieni comunque in camera qualcosa di collaudato (pane, banana, barretta)."
       ]
      }
     ],
@@ -1662,7 +1754,7 @@
        {
         "quando": "Dom 6",
         "titolo": "La maratona",
-        "html": "<p><b>Colazione dalle 5:45</b>, poi resti in hotel fino a pochi minuti prima di entrare in griglia, a circa 300 metri: la strada te la indichiamo noi. Partenze a ondate dalle <b>8:15</b> alle <b>9:35</b>, arrivo sulla passerella blu davanti all'Hemisfèric e rientro a piedi (circa 400 metri). <b>Alle 17:00 foto con la medaglia</b> alla Terrazza dell'Umbracle.</p>"
+        "html": "<p><b>Colazione dalle 5:45</b>, poi a piedi fino al tuo cajón, a 5–15 minuti dall'hotel: la strada te la indichiamo noi. Cajones aperti dalle 7:15, partenze a ondate dalle <b>8:15</b> alle <b>9:35</b>, arrivo sulla passerella blu davanti all'Hemisfèric e rientro a piedi (circa 400 metri). <b>Alle 17:00 foto con la medaglia</b> alla Terrazza dell'Umbracle.</p>"
        },
        {
         "quando": "Lun 7",
@@ -1814,7 +1906,7 @@
       "tipo": "box",
       "stile": "kirun",
       "titolo": "Con il volo charter ci pensiamo noi",
-      "html": "<p>Dall'aeroporto il transfer si ferma all'Expo per <b>un'ora</b>, il tempo di ritirare pettorale e sacca e fare un giro tra gli stand; poi si prosegue verso gli hotel. Tieni documento e conferma d'iscrizione nel bagaglio a mano.</p>"
+      "html": "<p>Dall'aeroporto il transfer si ferma all'Expo per <b>un'ora</b>, il tempo di ritirare pettorale e sacca e fare un giro tra gli stand; poi si prosegue verso gli hotel. Tieni documento e QR code del pettorale a portata di mano.</p>"
      }
     ],
     "expo_da_hotel": "In <b>taxi</b>: la fiera è dall'altra parte della città, calcola almeno 20–25 minuti.",
@@ -1864,14 +1956,14 @@
      },
      {
       "tipo": "p",
-      "html": "La partenza è alla Città delle Arti e delle Scienze, a poco più di 1 km dall'hotel: si va <b>a piedi</b>, in circa 15 minuti, ed è già riscaldamento. Esci con margine: domenica mattina molte strade intorno al percorso sono chiuse, meglio non contare sul taxi. L'orario di apertura dei cajones sarà nella Race Guide ufficiale: lo aggiungiamo appena esce. Domenica lo staff è raggiungibile al telefono e su WhatsApp."
+      "html": "La linea di partenza è alla Città delle Arti e delle Scienze, a poco più di 1 km dall'hotel: si va <b>a piedi</b>, in circa 15 minuti, ed è già riscaldamento. I cajones sono in fila alle spalle della partenza per oltre un chilometro: dal cajón 7 in poi calcola altri 10–15 minuti di cammino. Esci con margine: i cajones aprono alle 7:15, all'ingresso ci sono i controlli e domenica mattina molte strade intorno al percorso sono chiuse, meglio non contare sul taxi. Domenica lo staff è raggiungibile al telefono e su WhatsApp."
      }
     ],
     "deposito_nota": "Senza guardaroba, esci dall'hotel con l'essenziale e un vecchio strato da togliere prima del via.",
-    "checklist_hotel": "Domenica mattina calcola circa 15 minuti a piedi da The Bank alla partenza, più il tempo per entrare nel cajón.",
+    "checklist_hotel": "Domenica mattina calcola circa 15 minuti a piedi da The Bank alla linea di partenza, altri 10–15 per i cajones dal 7 in poi e il tempo per i controlli all'ingresso.",
     "percorso_hotel": "Chi ti accompagna può vederti passare sull'<b>Avinguda del Port</b> (km 22–23), vicino all'hotel, e poi spostarsi verso l'arrivo alla Città delle Arti.",
     "arrivo_rientro": "<b>Rientro in hotel</b>: The Bank è a poco più di 1 km dall'area di arrivo, a piedi o in taxi. Fino al passaggio degli ultimi runner molte strade sono chiuse, compresa l'Avinguda del Port: taxi e auto possono dover fare giri lunghi.",
-    "citta_metro": "<b>Metro e tram</b> (Metrovalencia): la rete collega centro, porto e spiaggia; si paga con carta contactless ai tornelli o con la tessera ricaricabile. Per la Città delle Arti la fermata più comoda è Oceanogràfic, sulla linea 10.",
+    "citta_metro": "<b>Metro e tram</b> (Metrovalencia): la rete collega centro, porto e spiaggia; si paga con carta contactless ai tornelli o con la tessera ricaricabile; con il pettorale ricevi una tessera con <b>quattro viaggi gratuiti</b> in zona AB+, aeroporto compreso, valida da venerdì 4 a lunedì 7 dicembre. Per la Città delle Arti la fermata più comoda è Oceanogràfic, sulla linea 10.",
     "cac_distanza": "a poco più di 1 km dall'hotel",
     "timeline_blocchi": [
      {
@@ -1890,7 +1982,7 @@
        {
         "quando": "Dom 6",
         "titolo": "La maratona",
-        "html": "<p><b>Colazione dalle 5:45</b>, poi a piedi fino alla partenza alla Città delle Arti e delle Scienze (circa 15 minuti). Partenze a ondate dalle <b>8:15</b> alle <b>9:35</b>, arrivo sulla passerella blu davanti all'Hemisfèric. <b>Alle 17:00 foto con la medaglia</b> alla Terrazza dell'Umbracle. Lo staff è raggiungibile al telefono per tutta la giornata.</p>"
+        "html": "<p><b>Colazione dalle 5:45</b>, poi a piedi fino alla partenza alla Città delle Arti e delle Scienze (circa 15 minuti, di più per i cajones arretrati). Cajones aperti dalle 7:15, partenze a ondate dalle <b>8:15</b> alle <b>9:35</b>, arrivo sulla passerella blu davanti all'Hemisfèric. <b>Alle 17:00 foto con la medaglia</b> alla Terrazza dell'Umbracle. Lo staff è raggiungibile al telefono per tutta la giornata.</p>"
        },
        {
         "quando": "Lun 7",
@@ -1984,7 +2076,7 @@
    {
     "tipo": "ul",
     "voci": [
-     "<b>Go to the Expo straight away</b>: Feria Valencia is about ten minutes by taxi from the airport. Collect your bib and bag in peace, then head to the hotel.",
+     "<b>Go to the Expo straight away</b>: Feria Valencia is about ten minutes by taxi from the airport. Collect your bib and bag in peace (there is left luggage at the entrance, 3 €), then head to the hotel.",
      "<b>Taxi</b>: from the arrivals rank, allow 20–25 minutes to the hotel; the easiest option with luggage.",
      "<b>Leaving</b>: check-out by 12:00 on Monday 7; ask reception about leaving your luggage. Allow 20–25 minutes by taxi to the airport, more at rush hour."
     ]
@@ -2050,14 +2142,14 @@
    },
    {
     "tipo": "p",
-    "html": "The start is at the City of Arts and Sciences, just over 1 km from the hotel: you go <b>on foot</b>, in about 15 minutes, and it already counts as a warm-up. Leave with time to spare: on Sunday morning many streets around the route are closed, so do not count on a taxi. The corral opening time will be in the official Race Guide: we will add it as soon as it is out. On Sunday the staff can be reached by phone and WhatsApp."
+    "html": "The start line is at the City of Arts and Sciences, just over 1 km from the hotel: you go <b>on foot</b>, in about 15 minutes, and it already counts as a warm-up. The corrals stretch back from the start for over a kilometre: from corral 7 onwards allow another 10–15 minutes' walk. Leave with time to spare: the corrals open at 7:15, there are checks at the entrance and on Sunday morning many streets around the route are closed, so do not count on a taxi. On Sunday the staff can be reached by phone and WhatsApp."
    }
   ],
   "deposito_nota": "Without a bag drop, leave the hotel with the essentials and an old layer to take off before the start.",
-  "checklist_hotel": "On Sunday morning allow about 15 minutes on foot from The Bank to the start, plus the time to enter your corral.",
+  "checklist_hotel": "On Sunday morning allow about 15 minutes on foot from The Bank to the start line, another 10–15 for corrals 7 onwards and the time for the checks at the entrance.",
   "percorso_hotel": "Whoever is with you can see you go by on the <b>Avinguda del Port</b> (km 22–23), near the hotel, and then move to the finish at the City of Arts.",
   "arrivo_rientro": "<b>Back to the hotel</b>: The Bank is just over 1 km from the finish area, on foot or by taxi. Until the last runners have passed many streets are closed, including the Avinguda del Port: taxis and cars may have to take long detours.",
-  "citta_metro": "<b>Metro and tram</b> (Metrovalencia): the network links the centre, the port and the beach; pay with a contactless card at the gates or with the rechargeable card. For the City of Arts the handiest stop is Oceanogràfic, on line 10.",
+  "citta_metro": "<b>Metro and tram</b> (Metrovalencia): the network links the centre, the port and the beach; pay with a contactless card at the gates or with the rechargeable card; with your bib you get a card with <b>four free trips</b> in zone AB+, airport included, valid from Friday 4 to Monday 7 December. For the City of Arts the handiest stop is Oceanogràfic, on line 10.",
   "cac_distanza": "just over 1 km from the hotel",
   "timeline_blocchi": [
    {
@@ -2076,7 +2168,7 @@
      {
       "quando": "Sun 6",
       "titolo": "The marathon",
-      "html": "<p><b>Breakfast from 5:45</b>, then on foot to the start at the City of Arts and Sciences (about 15 minutes). Wave starts from <b>8:15</b> to <b>9:35</b>, finish on the blue walkway in front of the Hemisfèric. <b>At 17:00 medal photo</b> on the Umbracle Terrace. The staff can be reached by phone all day.</p>"
+      "html": "<p><b>Breakfast from 5:45</b>, then on foot to the start at the City of Arts and Sciences (about 15 minutes, more for the corrals further back). Corrals open from 7:15, wave starts from <b>8:15</b> to <b>9:35</b>, finish on the blue walkway in front of the Hemisfèric. <b>At 17:00 medal photo</b> on the Umbracle Terrace. The staff can be reached by phone all day.</p>"
      },
      {
       "quando": "Mon 7",
@@ -2148,12 +2240,12 @@
     "percorso_hotel": "<b>Partenza e arrivo sono a pochi minuti a piedi dal tuo hotel</b>: chi ti accompagna può vederti partire e arrivare.",
     "arrivo_rientro": "<b>Rientro in hotel a piedi</b>: dall'uscita della zona runner all'Holiday Inn Express sono circa 400 metri, la strada te la indichiamo noi.",
     "deposito_nota": "Dall'Holiday Inn Express non ti serve: lascia tutto in camera.",
-    "checklist_hotel": "Domenica mattina resti in camera fino a pochi minuti prima dell'entrata in griglia, a circa 300 metri: la strada te la indichiamo noi.",
+    "checklist_hotel": "Domenica mattina esci dall'hotel circa 45 minuti prima dell'orario della tua ondata: il cajón è a 5–15 minuti a piedi e la strada te la indichiamo noi.",
     "ib_sabato_corsa": "8:30 corsa di gruppo dall'Holiday Inn Express",
      "sabato_corsa": "Ritrovo nella hall qualche minuto prima, in tenuta da corsa.",
     "tour_partenza": "Partenza di gruppo <b>dall'Holiday Inn Express alle 10:15</b>, con i mezzi pubblici o Uber.",
     "sabato_sera": "<b>Dalle 18:45 alle 19:45 lo staff è nella hall</b> per il punto della vigilia e le ultime domande.",
-    "citta_metro": "<b>Metro e tram</b> (Metrovalencia): dall'hotel la linea 10, fermata Oceanogràfic, porta in centro ad Alacant in una decina di minuti; da lì la stazione Xàtiva per le altre linee. Si paga con carta contactless ai tornelli o con la tessera ricaricabile.",
+    "citta_metro": "<b>Metro e tram</b> (Metrovalencia): dall'hotel la linea 10, fermata Oceanogràfic, porta in centro ad Alacant in una decina di minuti; da lì la stazione Xàtiva per le altre linee. Si paga con carta contactless ai tornelli o con la tessera ricaricabile; con il pettorale ricevi una tessera con <b>quattro viaggi gratuiti</b> in zona AB+, aeroporto compreso, valida da venerdì 4 a lunedì 7 dicembre: martedì 8, per il rientro, non vale più.",
     "cac_distanza": "a cinque minuti dall'hotel",
     "gara_blocchi": [
      {
@@ -2162,11 +2254,11 @@
      },
      {
       "tipo": "p",
-      "html": "L'Holiday Inn Express Ciudad de las Ciencias è in una <b>posizione privilegiata</b>: potrai rimanere in hotel fino a pochi minuti prima dell'entrata in griglia. Non è previsto il deposito borse, ma la tua camera è probabilmente più vicina all'accesso delle griglie e al ritiro della borsa di quanto non sia il deposito borse stesso."
+      "html": "L'Holiday Inn Express Ciudad de las Ciencias è in una <b>posizione privilegiata</b>: i cajones sono a <b>5–15 minuti a piedi</b>, secondo la griglia che ti è stata assegnata, e puoi aspettare in camera fino al momento di uscire. Non è previsto il deposito borse, ma la tua camera è probabilmente più vicina all'accesso delle griglie e al ritiro della borsa di quanto non sia il deposito borse stesso."
      },
      {
       "tipo": "p",
-      "html": "Ti indicheremo come accedere alla griglia, che è a <b>circa 300 metri</b> dall'hotel, e la strada per rientrare in hotel a piedi, che dal punto di uscita della zona runner dista <b>circa 400 metri</b>. Non dovrai utilizzare alcun mezzo di trasporto."
+      "html": "Ti indicheremo l'ingresso del tuo cajón e la strada per rientrare in hotel a piedi, che dal punto di uscita della zona runner dista <b>circa 400 metri</b>. Non dovrai utilizzare alcun mezzo di trasporto. I cajones centrali sono i più vicini all'hotel; il 10 e l'11, in fondo al viale, sono a circa un chilometro. <b>Esci dall'hotel circa 45 minuti prima dell'orario della tua ondata</b>: alle 7:30 se parti alle 8:15, alle 8:50 se parti alle 9:35."
      }
     ],
     "chip_viaggio": "Viaggio: 5–8 dicembre",
@@ -2219,7 +2311,7 @@
      },
      {
       "tipo": "p",
-      "html": "Per la maratona è una <b>posizione privilegiata</b>: l'accesso alle griglie è a circa 300 metri dall'hotel, l'uscita della zona runner a circa 400. Il giorno della gara non ti serve nessun mezzo di trasporto."
+      "html": "Per la maratona è una <b>posizione privilegiata</b>: i cajones sono a 5–15 minuti a piedi dall'hotel, secondo la griglia, e l'uscita della zona runner a circa 400 metri. Il giorno della gara non ti serve nessun mezzo di trasporto."
      },
      {
       "tipo": "link",
@@ -2242,7 +2334,7 @@
       "tipo": "ul",
       "voci": [
        "<b>Check-in</b> dalle 16:00, <b>check-out</b> entro le 12:00; prima e dopo il bagaglio si lascia in reception.",
-       "La colazione a buffet è inclusa. La mattina della gara è servita <b>dalle 5:45</b>: con la griglia a 300 metri hai tutto il tempo. Tieni comunque in camera qualcosa di collaudato (pane, banana, barretta)."
+       "La colazione a buffet è inclusa. La mattina della gara è servita <b>dalle 5:45</b>: con i cajones a pochi minuti a piedi hai tutto il tempo. Tieni comunque in camera qualcosa di collaudato (pane, banana, barretta)."
       ]
      }
     ],
@@ -2258,7 +2350,7 @@
        {
         "quando": "Dom 6",
         "titolo": "La maratona",
-        "html": "<p><b>Colazione dalle 5:45</b>, poi resti in hotel fino a pochi minuti prima di entrare in griglia, a circa 300 metri: la strada te la indichiamo noi. Partenze a ondate dalle <b>8:15</b> alle <b>9:35</b>, arrivo sulla passerella blu davanti all'Hemisfèric e rientro a piedi (circa 400 metri). <b>Alle 17:00 foto con la medaglia</b> alla Terrazza dell'Umbracle.</p>"
+        "html": "<p><b>Colazione dalle 5:45</b>, poi a piedi fino al tuo cajón, a 5–15 minuti dall'hotel: la strada te la indichiamo noi. Cajones aperti dalle 7:15, partenze a ondate dalle <b>8:15</b> alle <b>9:35</b>, arrivo sulla passerella blu davanti all'Hemisfèric e rientro a piedi (circa 400 metri). <b>Alle 17:00 foto con la medaglia</b> alla Terrazza dell'Umbracle.</p>"
        },
        {
         "quando": "Lun 7",
@@ -2330,12 +2422,12 @@
     "percorso_hotel": "<b>The start and finish are a few minutes' walk from your hotel</b>: whoever is with you can see you start and finish.",
     "arrivo_rientro": "<b>Walk back to the hotel</b>: from the runners' exit to the Holiday Inn Express it is about 400 metres, and we will show you the way.",
     "deposito_nota": "From the Holiday Inn Express you do not need it: leave everything in your room.",
-    "checklist_hotel": "On Sunday morning you stay in your room until a few minutes before entering your corral, about 300 metres away: we will show you the way.",
+    "checklist_hotel": "On Sunday morning leave the hotel about 45 minutes before your wave's start time: your corral is a 5–15 minute walk away and we will show you the way.",
     "ib_sabato_corsa": "8:30 group run from the Holiday Inn Express",
      "sabato_corsa": "Meet in the lobby a few minutes before, ready to run.",
     "tour_partenza": "Group departure <b>from the Holiday Inn Express at 10:15</b>, by public transport or Uber.",
     "sabato_sera": "<b>From 18:45 to 19:45 the staff are in the lobby</b> for the race-eve briefing and last questions.",
-    "citta_metro": "<b>Metro and tram</b> (Metrovalencia): from the hotel, line 10 from Oceanogràfic takes you to Alacant in the centre in about ten minutes; from there, Xàtiva station for the other lines. Pay with a contactless card at the gates or with the rechargeable card.",
+    "citta_metro": "<b>Metro and tram</b> (Metrovalencia): from the hotel, line 10 from Oceanogràfic takes you to Alacant in the centre in about ten minutes; from there, Xàtiva station for the other lines. Pay with a contactless card at the gates or with the rechargeable card; with your bib you get a card with <b>four free trips</b> in zone AB+, airport included, valid from Friday 4 to Monday 7 December: it is no longer valid on Tuesday 8, for your trip home.",
     "cac_distanza": "five minutes from the hotel",
     "sezione_hotel": [
      {
@@ -2344,7 +2436,7 @@
      },
      {
       "tipo": "p",
-      "html": "For the marathon it is a <b>prime location</b>: the corral entrance is about 300 metres from the hotel and the runners' exit about 400 metres. On race day you will not need any transport."
+      "html": "For the marathon it is a <b>prime location</b>: the corrals are a 5–15 minute walk from the hotel, depending on your corral, and the runners' exit is about 400 metres away. On race day you will not need any transport."
      },
      {
       "tipo": "link",
@@ -2367,7 +2459,7 @@
       "tipo": "ul",
       "voci": [
        "<b>Check-in</b> from 16:00, <b>check-out</b> by 12:00; luggage can be left at reception before and after.",
-       "Buffet breakfast is included. On race morning it is served <b>from 5:45</b>: with your corral 300 metres away you have plenty of time. Keep something you have tested in your room anyway (bread, banana, a bar)."
+       "Buffet breakfast is included. On race morning it is served <b>from 5:45</b>: with the corrals a few minutes' walk away you have plenty of time. Keep something you have tested in your room anyway (bread, banana, a bar)."
       ]
      }
     ],
@@ -2378,11 +2470,11 @@
      },
      {
       "tipo": "p",
-      "html": "The Holiday Inn Express Ciudad de las Ciencias is in a <b>prime location</b>: you can stay at the hotel until a few minutes before entering your corral. There is no bag drop for you, but your room is probably closer to the corral entrance and to the post-race area than the bag drop itself."
+      "html": "The Holiday Inn Express Ciudad de las Ciencias is in a <b>prime location</b>: the corrals are a <b>5–15 minute walk</b> away, depending on the corral you have been assigned, and you can wait in your room until it is time to leave. There is no bag drop for you, but your room is probably closer to the corral entrance and to the post-race area than the bag drop itself."
      },
      {
       "tipo": "p",
-      "html": "We will show you how to reach your corral, <b>about 300 metres</b> from the hotel, and the way back to the hotel on foot, <b>about 400 metres</b> from the runners' exit. You will not need any transport."
+      "html": "We will show you the entrance to your corral and the way back to the hotel on foot, <b>about 400 metres</b> from the runners' exit. You will not need any transport. The middle corrals are the nearest to the hotel; 10 and 11, at the far end of the avenue, are about a kilometre away. <b>Leave the hotel about 45 minutes before your wave's start time</b>: at 7:30 if you start at 8:15, at 8:50 if you start at 9:35."
      }
     ],
     "chip_viaggio": "Trip: 5–8 December",
@@ -2437,7 +2529,7 @@
        {
         "quando": "Sun 6",
         "titolo": "The marathon",
-        "html": "<p><b>Breakfast from 5:45</b>, then stay at the hotel until a few minutes before entering your corral, about 300 metres away: we will show you the way. Wave starts from <b>8:15</b> to <b>9:35</b>, finish on the blue walkway in front of the Hemisfèric and walk back (about 400 metres). <b>At 17:00 medal photo</b> on the Umbracle Terrace.</p>"
+        "html": "<p><b>Breakfast from 5:45</b>, then walk to your corral, 5–15 minutes from the hotel: we will show you the way. Corrals open from 7:15, wave starts from <b>8:15</b> to <b>9:35</b>, finish on the blue walkway in front of the Hemisfèric and walk back (about 400 metres). <b>At 17:00 medal photo</b> on the Umbracle Terrace.</p>"
        },
        {
         "quando": "Mon 7",
