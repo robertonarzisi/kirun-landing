@@ -34,6 +34,16 @@ EVENTS = {
         "cta": "Prenota",
         "superhalfs": True,
     },
+    "cardiff-half-marathon-2027": {
+        "kicker": "RUN + TRAVEL · MEZZA MARATONA",
+        "title": ["Cardiff Half", "Marathon 2027"],
+        "info1": "1–4 ottobre 2027 · 4 giorni / 3 notti",
+        "info2": "Clayton Hotel Cardiff · staff KiRun al seguito",
+        "ribbon": None,   # Eventi."Evidenza Social" vuoto al 16/12/2026
+        "ribbon_style": None,
+        "cta": "Prenota",
+        "superhalfs": True,
+    },
     "sevilla-marathon-2027": {
         "kicker": "RUN + TRAVEL · MARATONA",
         "title": ["Sevilla", "Marathon 2027"],
