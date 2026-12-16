@@ -74,6 +74,16 @@ EVENTS = {
         "cta": "Prenota",
         "superhalfs": True,
     },
+    "valencia-half-marathon-2027": {
+        "kicker": "RUN + TRAVEL · MEZZA MARATONA",
+        "title": ["Valencia Half", "Marathon 2027"],
+        "info1": "22–25 ottobre 2027 · 4 giorni / 3 notti",
+        "info2": "Holiday Inn Ciudad de las Ciencias · staff KiRun",
+        "ribbon": None,
+        "ribbon_style": None,
+        "cta": "Prenota",
+        "superhalfs": True,
+    },
     "lisbon-half-marathon-2027": {
         "kicker": "RUN + TRAVEL · MEZZA MARATONA",
         "title": ["Lisbona Half", "Marathon 2027"],
