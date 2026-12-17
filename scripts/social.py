@@ -227,8 +227,14 @@ def ribbon_tag(canvas, x, y, text, style):
     tracked(ImageDraw.Draw(canvas), (x + skew + pad_x - 4, y + (h - font.size) // 2 - 4), text, font, fg, tracking=tr)
     return h
 
-def compose(slug, fmt):
-    ev = EVENTS[slug]
+def fit(weight, size, lines, max_w, tracking=0, min_size=40):
+    """Font alla dimensione massima <= size per cui tutte le righe stanno in max_w (titoli lunghi, hotel lunghi)."""
+    while size > min_size and max(tracked_len(l, F(weight, size), tracking) for l in lines) > max_w:
+        size -= 2
+    return F(weight, size), size
+
+def compose(slug, fmt, ev=None):
+    ev = ev or EVENTS[slug]
     W, H = (1080, 1350) if fmt == "post" else (1080, 1920)
     M = 72
     hero = Image.open(os.path.join(HERO_DIR, f"{slug}.jpg")).convert("RGB")
@@ -257,12 +263,13 @@ def compose(slug, fmt):
 
     shadow = (10, 20, 32, 160)
     kicker_f = F("Medium", 33)
-    head_f = F("SemiBold", 97)
-    info_f = F("Regular", 37)
+    head_f, head_size = fit("SemiBold", 97, ev["title"], W - 2 * M)
+    head_lh = int(round(head_size * 112 / 97))
+    info_f, _ = fit("Regular", 37, [ev["info1"], ev["info2"]], W - 2 * M, min_size=28)
     cta_f = F("SemiBold", 34)
 
     # altezza del blocco testo, per ancorarlo in basso (post) o nel pannello (story)
-    block = 62 + 112 * len(ev["title"]) + 18 + 56
+    block = 62 + head_lh * len(ev["title"]) + 18 + 56
     block += 76 + 82 if ev["cta"] else 56
     if ev["ribbon"]:
         block += 62 + 26
@@ -280,7 +287,7 @@ def compose(slug, fmt):
     y += 62
     for line in ev["title"]:
         tracked(draw, (M - 4, y), line, head_f, BIANCO, shadow=shadow)
-        y += 112
+        y += head_lh
 
     y += 18
     tracked(draw, (M, y), ev["info1"], info_f, CARTA, shadow=shadow)
@@ -297,7 +304,14 @@ def compose(slug, fmt):
 
 if __name__ == "__main__":
     ensure_fonts()
-    import sys
+    import sys, json
+    if len(sys.argv) == 3 and sys.argv[1] == "--json":
+        # Modalita automatica (servizio kirun-social-grafiche, chiamato da Cora): {"slug": ..., "evento": {kicker, title[], info1,
+        # info2, ribbon, ribbon_style, cta, superhalfs}} costruito in n8n dai campi Airtable Eventi.
+        dati = json.loads(open(sys.argv[2], encoding="utf-8").read())
+        for fmt in ("post", "story"):
+            compose(dati["slug"], fmt, dati["evento"])
+        sys.exit(0)
     slugs = sys.argv[1:] or list(EVENTS)
     for slug in slugs:
         for fmt in ("post", "story"):
