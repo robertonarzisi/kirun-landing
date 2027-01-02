@@ -66,3 +66,19 @@ Prima guida: **Copenhagen Half Marathon 2026** (mezza dei WRRC Copenhagen 26, 20
 Seconda guida: **Cardiff Half Marathon 2026** (04/10/2026, Clayton Hotel Cardiff), solo IT,
 `scripts/guide-data/cardiff-half-marathon-2026.json` → `/guide/cardiff-half-marathon-2026/`.
 
+
+## Tracciamento (dal 02/01/2027)
+
+`assets/consenso.js` mostra il banner e, solo dopo «Accetta», carica **Google Analytics 4** (`G-RDG3MP8FVV`, la proprietà di
+ki-run.it: le landing compaiono in GA4 con host `go.ki-run.it`) e il **Meta Pixel** `990831093973383`.
+
+| Cosa succede | GA4 | Pixel |
+| --- | --- | --- |
+| pagina vista | `page_view` | `PageView` |
+| pagina di un evento (`/eventi/<slug>/`) | `view_item` | — |
+| clic su «Prenota» (`a.cta`) | `begin_checkout` | `ClickPrenota` |
+| richiesta informazioni inviata (`richiesta-info.js`) | `generate_lead` (`form_id: landing_info`) | `RichiestaInfo` |
+
+I nomi GA4 sono gli stessi del sito ki-run.it. La prenotazione vera resta fuori da GA4 (arriva a Meta dal server). La chiave del
+consenso in `localStorage` è `kirun_consenso_tracciamento` (prima `kirun_consenso_meta`): chi aveva accettato il solo pixel rivede
+il banner. Banner e pagina `/cookie/` nominano tutti e due gli strumenti: se se ne aggiunge un terzo vanno aggiornati insieme.
