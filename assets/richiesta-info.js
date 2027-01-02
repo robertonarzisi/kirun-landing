@@ -65,6 +65,8 @@
       esito.textContent = T.ok;
       esito.hidden = false;
       if (window.fbq) { fbq('trackCustom', 'RichiestaInfo', { content_name: dati.event_key }); }
+      // GA4 (caricato da consenso.js solo dopo «Accetta»): la richiesta informazioni è un lead, come sul sito
+      if (window.kirunGA4 && window.gtag) { try { gtag('event', 'generate_lead', { form_id: 'landing_info', item_id: dati.event_key }); } catch (e) {} }
     }).catch(function () {
       esito.textContent = T.err;
       esito.hidden = false;

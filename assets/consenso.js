@@ -1,18 +1,24 @@
-/* KiRun — banner cookie e caricamento condizionato del Meta Pixel «KiRun Landing».
-   Eventi browser: PageView e ClickPrenota (custom). Il Lead vero (prenotazione) arriva
+/* KiRun — banner cookie e caricamento condizionato di Google Analytics 4 e del Meta Pixel «KiRun Landing».
+   GA4: proprietà «ki-run.it» (G-RDG3MP8FVV), la stessa del sito, qui con host go.ki-run.it (dal 02/01/2027):
+   page_view, view_item sulle pagine evento, begin_checkout al clic su «Prenota», generate_lead quando parte
+   una richiesta informazioni (in richiesta-info.js). Stessi nomi degli eventi del sito ki-run.it.
+   Pixel, eventi browser: PageView e ClickPrenota (custom). Il Lead vero (prenotazione) arriva
    dal server via Conversions API (n8n Booking Landing), cosi non si contano due volte.
-   Il pixel parte SOLO dopo «Accetta». La scelta vive in localStorage per 365 giorni
-   e si cambia dalla pagina /cookie/ (window.kirunConsenso.reset()). */
+   GA4 e pixel partono SOLO dopo «Accetta». La scelta vive in localStorage per 365 giorni
+   e si cambia dalla pagina /cookie/ (window.kirunConsenso.reset()).
+   La chiave è cambiata il 02/01/2027 (era kirun_consenso_meta): chi aveva accettato il solo pixel
+   rivede il banner, perché il consenso dato allora non copriva Google Analytics. */
 (function () {
   var PIXEL = '990831093973383';
-  var KEY = 'kirun_consenso_meta';
+  var GA4 = 'G-RDG3MP8FVV';
+  var KEY = 'kirun_consenso_tracciamento';
   var GIORNI = 365;
   var lang = (document.documentElement.lang || 'it').slice(0, 2);
   var T = lang === 'en' ? {
-    testo: 'We use the Meta pixel to see whether our ads bring people here and to show you relevant ads on Facebook and Instagram. No other tracking.',
+    testo: 'We use Google Analytics and the Meta pixel to see where visits to this page come from and to show you relevant KiRun ads on Facebook and Instagram. No other tracking.',
     info: 'Cookie policy', ok: 'Accept', no: 'Decline', infoUrl: '/cookie/#en'
   } : {
-    testo: 'Usiamo il pixel Meta per capire se le nostre inserzioni portano fin qui e per mostrarti annunci pertinenti su Facebook e Instagram. Nessun altro tracciamento.',
+    testo: 'Usiamo Google Analytics e il pixel Meta per capire da dove arrivano le visite a questa pagina e per mostrarti annunci KiRun pertinenti su Facebook e Instagram. Nessun altro tracciamento.',
     info: 'Informativa cookie', ok: 'Accetta', no: 'Rifiuta', infoUrl: '/cookie/'
   };
 
@@ -29,6 +35,29 @@
   function slug() {
     var m = location.pathname.match(/\/eventi\/([^\/]+)/);
     return m ? m[1] : location.pathname;
+  }
+  function evento() { return /\/eventi\/[^\/]+/.test(location.pathname); }
+  function titolo() {
+    var h = document.querySelector('h1');
+    return (h && h.textContent.replace(/\s+/g, ' ').trim()) || slug();
+  }
+  function caricaGA4() {
+    if (window.kirunGA4) return;
+    window.kirunGA4 = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA4;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA4, { anonymize_ip: true });
+    if (evento()) gtag('event', 'view_item', { items: [{ item_id: slug(), item_name: titolo() }] });
+    document.querySelectorAll('a.cta').forEach(function (a) {
+      a.addEventListener('click', function () {
+        try { gtag('event', 'begin_checkout', { items: [{ item_id: slug(), item_name: titolo() }] }); } catch (e) {}
+      });
+    });
   }
   function caricaPixel() {
     if (window.fbq) return;
@@ -67,13 +96,17 @@
     d.innerHTML = '<p>' + T.testo + ' <a href="' + T.infoUrl + '">' + T.info + '</a></p>' +
       '<div class="azioni"><button type="button" class="ok">' + T.ok + '</button>' +
       '<button type="button" class="no">' + T.no + '</button></div>';
-    d.querySelector('.ok').addEventListener('click', function () { scrivi('si'); d.remove(); caricaPixel(); });
+    d.querySelector('.ok').addEventListener('click', function () { scrivi('si'); d.remove(); carica(); });
     d.querySelector('.no').addEventListener('click', function () { scrivi('no'); d.remove(); });
     document.body.appendChild(d);
   }
+  function carica() {
+    try { caricaGA4(); } catch (e) {}
+    caricaPixel();
+  }
   function avvia() {
     var scelta = leggi();
-    if (scelta === 'si') caricaPixel();
+    if (scelta === 'si') carica();
     else if (scelta !== 'no') mostraBanner();
   }
   window.kirunConsenso = {
